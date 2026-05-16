@@ -1,0 +1,27 @@
+{
+  "wrapper": "section#wishlist.wishlist",
+  "sections": {
+    "top": {
+      "type": "main-page",
+      "settings": {
+        "banner_image": "shopify:\/\/shop_images\/ds_1.jpg",
+        "color_text": "#ffffff",
+        "layout": "container page-width"
+      }
+    },
+    "main": {
+      "type": "wishlist-template",
+      "settings": {
+        "layout": "container page-width",
+        "columns_desktop": 6,
+        "columns_tablet": 4,
+        "columns_mobile": "2",
+        "gutter": 4
+      }
+    }
+  },
+  "order": [
+    "top",
+    "main"
+  ]
+}

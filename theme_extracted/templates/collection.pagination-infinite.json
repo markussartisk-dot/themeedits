@@ -1,0 +1,124 @@
+{
+  "sections": {
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "layout_container": "container page-width",
+        "style": "style-1",
+        "show_collection_image": true,
+        "show_collection_description": true,
+        "products_per_page": 12,
+        "columns_desktop": 3,
+        "columns_tablet": 3,
+        "columns_mobile": 2,
+        "gutter": 4,
+        "pagination": "infinite",
+        "image_height": "h-ratio-1-1",
+        "image_position": "object_position_middle_center",
+        "show_secondary_image": true,
+        "enable_quick_add": true,
+        "show_border": true,
+        "color_border": "#ebebeb",
+        "border_radius": 0,
+        "border_width": 1,
+        "border_style": "solid",
+        "enable_collection_list": true,
+        "collection_list": [
+          "newarrivals",
+          "beauty",
+          "cycling",
+          "shoes",
+          "thermoses",
+          "wireless-bluetooth-speaker"
+        ],
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "open_dropdown": true,
+        "limit_height": true,
+        "margin_top": 0,
+        "margin_bottom": 70,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_t7mRz4": {
+      "type": "marque",
+      "blocks": {
+        "marque_mHpYx3": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_HTgJFK": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_kgnKtf": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_RwWWDx": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_EUj9fM": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_gjPcdi": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        }
+      },
+      "block_order": [
+        "marque_mHpYx3",
+        "marque_HTgJFK",
+        "marque_kgnKtf",
+        "marque_RwWWDx",
+        "marque_EUj9fM",
+        "marque_gjPcdi"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": false,
+        "label_font_size": "h6",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#f16424",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "product-grid",
+    "marque_t7mRz4"
+  ]
+}

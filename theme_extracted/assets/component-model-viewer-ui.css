@@ -1,0 +1,10 @@
+.shopify-model-viewer-ui .shopify-model-viewer-ui__poster-control-icon {
+  width: 48px;
+  height: 48px;
+  margin-top: 3px;
+}
+
+.shopify-model-viewer-ui .shopify-model-viewer-ui__button--poster:hover,
+.shopify-model-viewer-ui .shopify-model-viewer-ui__button--poster:focus {
+  transform: translate(-50%, -50%) scale(1.1);
+}

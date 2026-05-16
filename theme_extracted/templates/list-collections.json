@@ -1,0 +1,183 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "collection_G8bFjm": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_G8bFjm"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout_container": "container page-width",
+        "style": "style-1",
+        "color_background_card": "#f7f7f7",
+        "preheading": "",
+        "heading": "Style #1",
+        "subheading": "",
+        "heading_size": "h2",
+        "heading_tag": "h2",
+        "heading_alignment": "text-start",
+        "display_type": "all",
+        "sort": "alphabetical",
+        "heading_size_card": "h5",
+        "heading_tag_card": "h2",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": 2,
+        "gutter": 4,
+        "margin_top": 0,
+        "margin_bottom": 50,
+        "padding_top": 30,
+        "padding_bottom": 50
+      }
+    },
+    "rich_text_CHEhU8": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "layout": "container page-width",
+        "full_width": false,
+        "style": "style-1",
+        "preheading": "About Me",
+        "heading": "<p>NOEWSTORE<\/p>",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "subheading": "<p>Founded in 2003, we are dedicated to providing high-quality products and services that meet the highest standards. Since our inception, we have always put quality first, earning the trust and loyalty of thousands of customers. With a commitment to continuous improvement and customer satisfaction, we strive to be a reliable choice for individuals and businesses alike.<\/p>",
+        "button_label": "All Collections",
+        "button_link": "#collections",
+        "button_style": "primary",
+        "text_alignment": "text-md-center text-lg-center",
+        "text_alignment_mobile": "text-center",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 30,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "collection_list_cAGE9U": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_iNGHJX": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "beauty",
+            "color_background": "#ffffff",
+            "b_enable": false,
+            "b_title": "",
+            "b_url": ""
+          }
+        },
+        "featured_collection_YCy439": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "cycling",
+            "color_background": "#ffffff",
+            "b_enable": false,
+            "b_title": "",
+            "b_url": ""
+          }
+        },
+        "featured_collection_QK9imt": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "thermoses",
+            "color_background": "#ffffff",
+            "b_enable": false,
+            "b_title": "",
+            "b_url": ""
+          }
+        },
+        "featured_collection_PX8XNH": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shoes",
+            "color_background": "#ffffff",
+            "b_enable": false,
+            "b_title": "",
+            "b_url": ""
+          }
+        },
+        "featured_collection_dpzrzh": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "wireless-bluetooth-speaker",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_img": "shopify:\/\/shop_images\/Frame_3_1_32c2cf97-6b60-4f44-b3e2-587a3d095cda.png",
+            "b_title": "Bluetooth Speaker",
+            "b_url": "shopify:\/\/collections\/wireless-bluetooth-speaker"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_iNGHJX",
+        "featured_collection_YCy439",
+        "featured_collection_QK9imt",
+        "featured_collection_PX8XNH",
+        "featured_collection_dpzrzh"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-4",
+        "enable_shape": false,
+        "style_shape": "style-3",
+        "preheading": "",
+        "heading": "",
+        "subheading": "",
+        "heading_size": "h2",
+        "heading_tag": "h2",
+        "heading_alignment": "text-start",
+        "heading_size_card": "h6",
+        "heading_tag_card": "h2",
+        "columns_desktop": 5,
+        "columns_tablet": 2,
+        "columns_mobile": 2,
+        "gutter": 4,
+        "enable_slider": false,
+        "style_slider": "slide-dark",
+        "enable_navigation": true,
+        "navigation_icon": "style-2",
+        "enable_pagination": true,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#ebebeb",
+        "color_background_gradient": "",
+        "enable_parallax": true,
+        "background_image": "shopify:\/\/shop_images\/sdf_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 150,
+        "padding_bottom": 100,
+        "custom_id": "collections",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_CHEhU8",
+    "collection_list_cAGE9U"
+  ]
+}

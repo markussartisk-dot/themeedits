@@ -1,0 +1,36 @@
+.totals {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.totals > * {
+  font-size: 16px;
+  margin: 0;
+}
+
+.totals * {
+  line-height: 1;
+}
+
+.totals > * + * {
+  margin-left: 20px;
+}
+
+.totals__total {
+  margin-top: 5px;
+}
+
+.totals__total-value {
+  font-size: 20px;
+}
+
+.cart__ctas + .totals {
+  margin-top: 20px;
+}
+
+@media all and (min-width: 750px) {
+  .totals {
+    justify-content: flex-end;
+  }
+}

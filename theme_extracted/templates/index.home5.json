@@ -1,0 +1,756 @@
+{
+  "sections": {
+    "banner_parallax_yTnAF9": {
+      "type": "banner-parallax",
+      "settings": {
+        "layout": "full-width",
+        "enable_custom_layout": false,
+        "image": "shopify:\/\/shop_images\/image_71_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "preheading": "What's New?",
+        "heading": "Looking for the perfect pair? You’re in the right place.",
+        "subheading": "",
+        "time": "",
+        "button_label": "",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "enable_scroll": false,
+        "id_scroll": "",
+        "max_width": 710,
+        "image_height": "h-100vh",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "text_box_position": "flex-middle-left",
+        "text_alignment": "text-md-start text-lg-start",
+        "use_custom_colors": true,
+        "color_text": "#302424",
+        "color_background": "rgba(0,0,0,0)",
+        "color_background_gradient": "",
+        "use_overlay": false,
+        "colors_overlay": "#ffffff",
+        "overlay_opacity": 0.3,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "image_height_mobile": "h-mb-400",
+        "text_alignment_mobile": "text-start",
+        "show_border": false,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "banner_parallax_UWJgMn": {
+      "type": "banner-parallax",
+      "settings": {
+        "layout": "full-width",
+        "enable_custom_layout": false,
+        "image": "shopify:\/\/shop_images\/image_69_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "preheading": "What's New?",
+        "heading": "No matter your style, we’ve got shoes that fit.",
+        "subheading": "",
+        "time": "",
+        "button_label": "See More",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "light",
+        "enable_scroll": false,
+        "id_scroll": "",
+        "max_width": 700,
+        "image_height": "h-100vh",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "text_box_position": "flex-middle-right",
+        "text_alignment": "text-md-end text-lg-end",
+        "use_custom_colors": true,
+        "color_text": "#e2e2e2",
+        "color_background": "rgba(0,0,0,0)",
+        "color_background_gradient": "",
+        "use_overlay": true,
+        "colors_overlay": "#0e0e0e",
+        "overlay_opacity": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "image_height_mobile": "h-mb-400",
+        "text_alignment_mobile": "text-start",
+        "show_border": false,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_84CHyn": {
+      "type": "marque",
+      "blocks": {
+        "marque_JJ6ARa": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_weMBYL": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_txa4xW": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_nF4rCN": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_eA8m3D": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_yUVgXV": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        }
+      },
+      "block_order": [
+        "marque_JJ6ARa",
+        "marque_weMBYL",
+        "marque_txa4xW",
+        "marque_nF4rCN",
+        "marque_eA8m3D",
+        "marque_yUVgXV"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": false,
+        "label_font_size": "h6",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": false,
+        "color_text": "#ffffff",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "padding_top": 20,
+        "padding_bottom": 0,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "rich_text_LiQVY7": {
+      "type": "rich-text",
+      "settings": {
+        "layout": "container page-width",
+        "full_width": false,
+        "style": "style-1",
+        "preheading": "About Me",
+        "heading": "<p>SHOEBRAND<\/p>",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "subheading": "<p>We specialize in delivering stylish, comfortable footwear for every step of your journey. With a strong focus on quality and design, each pair is crafted to suit diverse lifestyles and fashion tastes. Our team is passionate about combining function with style, offering shoes that not only look good but feel great. Now available in stores and online, our products have reached customers in over 40 countries around the world.<\/p>",
+        "button_label": "More Details",
+        "button_link": "shopify:\/\/pages\/about-us",
+        "button_style": "link",
+        "text_alignment": "text-md-center text-lg-center",
+        "text_alignment_mobile": "text-center",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_KX8RXJ": {
+      "type": "marque",
+      "blocks": {
+        "marque_JtBqMf": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_JCrQEi": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_KrMQbt": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_aLnAdC": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_EQzYcU": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_kUeXbh": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        }
+      },
+      "block_order": [
+        "marque_JtBqMf",
+        "marque_JCrQEi",
+        "marque_KrMQbt",
+        "marque_aLnAdC",
+        "marque_EQzYcU",
+        "marque_kUeXbh"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": true,
+        "label_font_size": "h6",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": false,
+        "color_text": "#ffffff",
+        "color_background": "#0e0e0e",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "multicolumn_VjMRmM": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_7mtgDR": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_480_1.jpg",
+            "preheading": "",
+            "heading": "Zero-Drop Sole",
+            "subheading": "Keeps your feet level from heel to toe for a natural stride.",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        },
+        "column_aNM3FQ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_482_1.jpg",
+            "preheading": "",
+            "heading": "Flexible & Thin Sole",
+            "subheading": "Moves with your feet, allowing full range of motion.",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        },
+        "column_qRhrwK": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_481_1.jpg",
+            "preheading": "",
+            "heading": "Durable Rubber Outsole",
+            "subheading": "Provides excellent grip and long-lasting wear.",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        },
+        "column_PkRQt4": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_52_1.jpg",
+            "preheading": "",
+            "heading": "Removable Insole",
+            "subheading": "Easily adjust fit by removing the insole for extra space.",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "column_7mtgDR",
+        "column_aNM3FQ",
+        "column_qRhrwK",
+        "column_PkRQt4"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-4",
+        "preheading": "",
+        "heading": "Features",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-center",
+        "image_width": "100",
+        "image_height": "adapt",
+        "text_alignment": "text-center",
+        "heading_size_card": "h5",
+        "heading_tag_card": "h2",
+        "columns_desktop": 4,
+        "columns_tablet": 2,
+        "gutter": 4,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "hr_tyaNEH": {
+      "type": "hr",
+      "settings": {
+        "layout": "container page-width",
+        "content": "Ready for Every Move",
+        "style": "style-1",
+        "color_background": "#f16424",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 30
+      }
+    },
+    "banner_grid_v2_zDCUMP": {
+      "type": "banner-grid-v2",
+      "blocks": {
+        "card_banner_RDNUHC": {
+          "type": "card-banner",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_53_1.jpg",
+            "heading": "Sporty Comfort",
+            "subheading": "",
+            "button_link": "shopify:\/\/collections\/all",
+            "use_custom_colors": true,
+            "color_text": "#ffffff",
+            "use_overlay": true,
+            "colors_overlay": "#302424",
+            "overlay_opacity": 0.3
+          }
+        },
+        "card_banner_k38ipz": {
+          "type": "card-banner",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_55_1.jpg",
+            "heading": "Play & Go",
+            "subheading": "",
+            "button_link": "",
+            "use_custom_colors": true,
+            "color_text": "#ffffff",
+            "use_overlay": true,
+            "colors_overlay": "#333333",
+            "overlay_opacity": 0.3
+          }
+        },
+        "card_banner_A4Vjg9": {
+          "type": "card-banner",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_54_1.jpg",
+            "heading": "Everyday Ease",
+            "subheading": "",
+            "button_link": "",
+            "use_custom_colors": true,
+            "color_text": "#f7f7f7",
+            "use_overlay": true,
+            "colors_overlay": "#333333",
+            "overlay_opacity": 0.3
+          }
+        },
+        "card_banner_XWQFPq": {
+          "type": "card-banner",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_56_1.jpg",
+            "heading": "Run Ready",
+            "subheading": "",
+            "button_link": "",
+            "use_custom_colors": true,
+            "color_text": "#ffffff",
+            "use_overlay": true,
+            "colors_overlay": "#333333",
+            "overlay_opacity": 0.3
+          }
+        }
+      },
+      "block_order": [
+        "card_banner_RDNUHC",
+        "card_banner_k38ipz",
+        "card_banner_A4Vjg9",
+        "card_banner_XWQFPq"
+      ],
+      "settings": {
+        "layout": "full-width",
+        "preheading": "",
+        "heading": "",
+        "subheading": "",
+        "heading_size": "h2",
+        "heading_tag": "h2",
+        "image_height": "h-550",
+        "heading_size_card": "h4",
+        "heading_tag_card": "h3",
+        "text_box_position": "flex-bottom-right",
+        "text_alignment": "text-md-center text-lg-center",
+        "gutter": 0,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "text_alignment_mobile": "text-end",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_hotspots_nCmQQj": {
+      "type": "image-with-hotspots",
+      "blocks": {
+        "hotspots_y9Aj66": {
+          "type": "hotspots",
+          "settings": {
+            "vertical_position": 25,
+            "horizontal_position": 25,
+            "heading": "Heading",
+            "subheading": "<p>Sale Off 30%<\/p>",
+            "product": ""
+          }
+        },
+        "hotspots_R7p66W": {
+          "type": "hotspots",
+          "settings": {
+            "vertical_position": 75,
+            "horizontal_position": 75,
+            "heading": "Heading",
+            "subheading": "<p>Sale Off 30%<\/p>",
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "hotspots_y9Aj66",
+        "hotspots_R7p66W"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-with-hotspots.presets.name",
+      "settings": {
+        "layout": "container page-width",
+        "image": "shopify:\/\/shop_images\/ss_1_c44e89e0-9f9b-4da2-8ef1-33d4222a21da.jpg",
+        "preheading": "",
+        "heading": "Shop The Look",
+        "subheading": "",
+        "button_label": "Shop All",
+        "button_link": "shopify:\/\/collections\/shoes",
+        "button_style": "dark",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "text_alignment": "text-md-center text-lg-center",
+        "use_custom_colors": true,
+        "color_text": "#000000",
+        "use_overlay": false,
+        "colors_overlay": "#ffffff",
+        "overlay_opacity": 0.3,
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "icon_with_text_6DyYfG": {
+      "type": "icon-with-text",
+      "blocks": {
+        "card_icon_NAVCzg": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi-credit-card",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "Secure Payment",
+            "subheading": "<p>Multiple payment methods with full encryption for your safety.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_MifaYK": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-truck",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "Fast Delivery",
+            "subheading": "<p>Nationwide delivery with trusted logistics partners.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_hUTWxL": {
+          "type": "card-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "bi bi-arrow-repeat",
+            "enable_svg": true,
+            "svg": "",
+            "heading": "Easy Return",
+            "subheading": "<p>Return or exchange within 7-14 days, no questions asked.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_JFmdhN": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi-telephone-inbound",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "24\/7 Support",
+            "subheading": "<p>We're always here to help via phone, email, or chat.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "card_icon_NAVCzg",
+        "card_icon_MifaYK",
+        "card_icon_hUTWxL",
+        "card_icon_JFmdhN"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "show_read_more": false,
+        "button_label": "Buy it now",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": "1",
+        "gutter": 4,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 70,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "featured_product_DYyR6k": {
+      "type": "featured-product",
+      "blocks": {
+        "title_KkYCzB": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "judge_me_reviews_preview_badge_homepage_HHaJL9": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge_homepage\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "product": "workout-casual-unisex-shoes"
+          }
+        },
+        "price_zDWAib": {
+          "type": "price",
+          "settings": {
+            "margin_top": 3,
+            "margin_bottom": 4
+          }
+        },
+        "variant_picker_NKDt4V": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "quantity_selector_HH4Qtp": {
+          "type": "quantity_selector",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "buy_buttons_gELTYA": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false,
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "popup_3kzfXx": {
+          "type": "popup",
+          "settings": {
+            "icon": "bi bi-check",
+            "text": "Size Chart",
+            "image": "shopify:\/\/shop_images\/sc.jpg",
+            "page": "",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        }
+      },
+      "block_order": [
+        "title_KkYCzB",
+        "judge_me_reviews_preview_badge_homepage_HHaJL9",
+        "price_zDWAib",
+        "variant_picker_NKDt4V",
+        "quantity_selector_HH4Qtp",
+        "buy_buttons_gELTYA",
+        "popup_3kzfXx"
+      ],
+      "settings": {
+        "style_layout": "container page-width",
+        "product": "workout-casual-unisex-shoes",
+        "secondary_background": false,
+        "media_size": "medium",
+        "media_right": false,
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "use_custom_colors": false,
+        "color_text": "#333333",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "collapsible_content_8M7He4": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_tKW8xK": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "What is your return and refund policy?",
+            "row_content": "<p>We accept returns within 14 days of purchase. Items must be unused and in their original packaging. Once we receive and inspect the returned item, we will process your refund within 5-7 business days. Shipping fees are non-refundable.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_AmW7L3": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Do you offer free shipping or have any shipping fees?",
+            "row_content": "<p>We offer free shipping on all orders over $50. For orders under $50, a flat shipping fee of $5 applies. Shipping costs will be calculated at checkout based on your location and the items in your cart.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xE7dCw": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "How long does it take to process and ship my order?",
+            "row_content": "<p>Orders are processed within 1-2 business days. Standard shipping usually takes 3-7 business days depending on your location. You will receive a confirmation email with tracking information once your order has been shipped.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_4fUgTA": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Do you offer any warranties or guarantees on your products?",
+            "row_content": "<p>Yes, we offer a 30-day satisfaction guarantee. If you're not happy with your purchase, you can return it for a refund or exchange. Some products may also come with a manufacturer warranty-please check the product page for specific details.<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_tKW8xK",
+        "collapsible_row_AmW7L3",
+        "collapsible_row_xE7dCw",
+        "collapsible_row_4fUgTA"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-2",
+        "image": "shopify:\/\/shop_images\/producshoe-2.jpg",
+        "preheading": "FAQs",
+        "heading": "You Asked, We Answered",
+        "subheading": "",
+        "heading_size": "h1",
+        "heading_tag": "h2",
+        "heading_alignment": "text-center",
+        "image_second": true,
+        "image_height": "h-450",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#f2f2f2",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "banner_parallax_yTnAF9",
+    "banner_parallax_UWJgMn",
+    "marque_84CHyn",
+    "rich_text_LiQVY7",
+    "marque_KX8RXJ",
+    "multicolumn_VjMRmM",
+    "hr_tyaNEH",
+    "banner_grid_v2_zDCUMP",
+    "image_with_hotspots_nCmQQj",
+    "icon_with_text_6DyYfG",
+    "featured_product_DYyR6k",
+    "collapsible_content_8M7He4"
+  ]
+}

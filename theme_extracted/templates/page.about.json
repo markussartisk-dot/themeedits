@@ -1,0 +1,260 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "banner_image": "shopify:\/\/shop_images\/ds_1.jpg",
+        "color_text": "#ffffff",
+        "layout": "container page-width"
+      }
+    },
+    "rich_text_ciTEVL": {
+      "type": "rich-text",
+      "settings": {
+        "layout": "container page-width",
+        "full_width": false,
+        "style": "style-1",
+        "preheading": "About me",
+        "heading": "<p>NOEWSTORE<\/p>",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "subheading": "<p>Founded in 2003, we are dedicated to providing high-quality products and services that meet the highest standards. Since our inception, we have always put quality first, earning the trust and loyalty of thousands of customers. With a commitment to continuous improvement and customer satisfaction, we strive to be a reliable choice for individuals and businesses alike.<\/p>",
+        "button_label": "Our Team",
+        "button_link": "#ourteam",
+        "button_style": "primary",
+        "text_alignment": "text-md-center text-lg-center",
+        "text_alignment_mobile": "text-center",
+        "use_custom_colors": false,
+        "color_text": "#ec1d1d",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 40,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_x3pzxw": {
+      "type": "marque",
+      "blocks": {
+        "marque_ihccgX": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Shop unique, handcrafted decor items designed to reflect your personal style and elevate your living space<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_p8fnFe": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Shop unique, handcrafted decor items designed to reflect your personal style and elevate your living space<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        }
+      },
+      "block_order": [
+        "marque_ihccgX",
+        "marque_p8fnFe"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": false,
+        "label_font_size": "h6",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#0e0e0e",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "quotes_v1_3jVTFp": {
+      "type": "quotes-v1",
+      "blocks": {
+        "quote_chCfJK": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"I’ve used many services before, but this one stands out for its reliability, smooth process, and clear focus on customer satisfaction from day one.\"<\/p>",
+            "author": "Emily Carter,",
+            "info": "Graphic Designer",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_dRtHj9": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"From the very first interaction, I felt confident I had made the right choice. Everything was handled efficiently, and the outcome was excellent.\"<\/p>",
+            "author": "Daniel Brooks",
+            "info": "Software Engineer",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_9zHhWt": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"I appreciate the dedication quality and service shown throughout. It’s rare to find such a dependable and well organized experience these days.\"<\/p>",
+            "author": "Chloe Anderson",
+            "info": "Architect",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_K9igGw": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"I’m truly impressed with the level of professionalism and care. Every detail was considered, and I felt supported throughout the entire process.\"<\/p>",
+            "author": "Thomas Bennett",
+            "info": "Business Analyst",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "quote_chCfJK",
+        "quote_dRtHj9",
+        "quote_9zHhWt",
+        "quote_K9igGw"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "Our Customer Say",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-center",
+        "enable_slider": true,
+        "style_slider": "slide-light",
+        "enable_navigation": true,
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": 1,
+        "gutter": 4,
+        "text_alignment": "text-center",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#e1ebf7",
+        "color_background_gradient": "",
+        "enable_parallax": true,
+        "background_image": "shopify:\/\/shop_images\/sdf_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "multicolumn_9TgiUX": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_TnHjH7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_55_1.jpg",
+            "preheading": "",
+            "heading": "Emily Davis",
+            "subheading": "Creative Director",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "primary"
+          }
+        },
+        "column_Phaz6Q": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_56_1.jpg",
+            "preheading": "",
+            "heading": "Michael Johnson",
+            "subheading": "Ideation Specialist",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "primary"
+          }
+        },
+        "column_REPTMd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_53_1.jpg",
+            "preheading": "",
+            "heading": "Sarah Brown",
+            "subheading": "Content Editor",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "column_TnHjH7",
+        "column_Phaz6Q",
+        "column_REPTMd"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-2",
+        "preheading": "",
+        "heading": "Our Team",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-center",
+        "image_width": "100",
+        "image_height": "adapt",
+        "text_alignment": "text-center",
+        "heading_size_card": "h6",
+        "heading_tag_card": "h3",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "gutter": 4,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 80,
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "custom_id": "ourteam",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_ciTEVL",
+    "marque_x3pzxw",
+    "quotes_v1_3jVTFp",
+    "multicolumn_9TgiUX"
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "sections": {
+    "collection_list_w8CCp8": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_jPfktr": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "audio",
+            "color_background": "rgba(0,0,0,0)",
+            "b_enable": true,
+            "b_title": "Wall Art",
+            "b_url": "shopify:\/\/collections\/newarrivals"
+          }
+        },
+        "featured_collection_DNmcGc": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Lighting",
+            "b_url": "shopify:\/\/collections\/decor"
+          }
+        },
+        "featured_collection_pFCkYe": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Vases",
+            "b_url": "shopify:\/\/collections\/decor"
+          }
+        },
+        "featured_collection_X7Ubqr": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Candles",
+            "b_url": "shopify:\/\/collections\/decor"
+          }
+        },
+        "featured_collection_4Ck7Qk": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Sculptures",
+            "b_url": "shopify:\/\/collections\/decor"
+          }
+        },
+        "featured_collection_yTJfYV": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Mirrors",
+            "b_url": "shopify:\/\/collections\/furniture"
+          }
+        },
+        "featured_collection_8T4hdh": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Organizers",
+            "b_url": "shopify:\/\/collections\/kitchen"
+          }
+        },
+        "featured_collection_CAFEBX": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Audio",
+            "b_url": "shopify:\/\/collections\/audio"
+          }
+        },
+        "featured_collection_9gk6gj": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Kitchen",
+            "b_url": "shopify:\/\/collections\/kitchen"
+          }
+        },
+        "featured_collection_mdLbrC": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "color_background": "#ffffff",
+            "b_enable": true,
+            "b_title": "Furniture",
+            "b_url": "shopify:\/\/collections\/furniture"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_jPfktr",
+        "featured_collection_DNmcGc",
+        "featured_collection_pFCkYe",
+        "featured_collection_X7Ubqr",
+        "featured_collection_4Ck7Qk",
+        "featured_collection_yTJfYV",
+        "featured_collection_8T4hdh",
+        "featured_collection_CAFEBX",
+        "featured_collection_9gk6gj",
+        "featured_collection_mdLbrC"
+      ],
+      "disabled": true,
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "layout": "container container-inner",
+        "style": "style-5",
+        "enable_shape": false,
+        "style_shape": "style-1",
+        "preheading": "",
+        "heading": "",
+        "subheading": "",
+        "heading_size": "h2",
+        "heading_tag": "h2",
+        "heading_alignment": "text-start",
+        "heading_size_card": "fs-16",
+        "heading_tag_card": "h2",
+        "columns_desktop": 9,
+        "columns_tablet": 5,
+        "columns_mobile": 3,
+        "gutter": 4,
+        "enable_slider": true,
+        "style_slider": "slide-dark",
+        "enable_navigation": true,
+        "navigation_icon": "style-1",
+        "enable_pagination": false,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "layout_container": "container-fluid",
+        "style": "style-1",
+        "show_collection_image": true,
+        "show_collection_description": true,
+        "products_per_page": 15,
+        "columns_desktop": 5,
+        "columns_tablet": 3,
+        "columns_mobile": 2,
+        "gutter": 4,
+        "pagination": "paginated",
+        "image_height": "h-ratio-1-1",
+        "image_position": "object_position_middle_center",
+        "show_secondary_image": true,
+        "enable_quick_add": true,
+        "show_border": false,
+        "color_border": "#ebebeb",
+        "border_radius": 0,
+        "border_width": 1,
+        "border_style": "solid",
+        "enable_collection_list": true,
+        "collection_list": [
+          "newarrivals",
+          "beauty",
+          "cycling",
+          "shoes",
+          "thermoses",
+          "wireless-bluetooth-speaker"
+        ],
+        "enable_filtering": true,
+        "filter_type": "drawer",
+        "enable_sorting": true,
+        "open_dropdown": true,
+        "limit_height": true,
+        "margin_top": 0,
+        "margin_bottom": 70,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_t7mRz4": {
+      "type": "marque",
+      "blocks": {
+        "marque_mHpYx3": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_HTgJFK": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_kgnKtf": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_RwWWDx": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_EUj9fM": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "marque_gjPcdi": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
+            "link": "shopify:\/\/collections"
+          }
+        }
+      },
+      "block_order": [
+        "marque_mHpYx3",
+        "marque_HTgJFK",
+        "marque_kgnKtf",
+        "marque_RwWWDx",
+        "marque_EUj9fM",
+        "marque_gjPcdi"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": false,
+        "label_font_size": "h6",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#f16424",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "collection_list_w8CCp8",
+    "product-grid",
+    "marque_t7mRz4"
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "sections": {
+    "slideshow_v1_fpMyVR": {
+      "type": "slideshow-v1",
+      "blocks": {
+        "item_bnYcUP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1087_1.png",
+            "image_position": "object_position_middle_center",
+            "preheading": "New in",
+            "heading": "Freedom for Pets, Peace of Mind for You",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "light",
+            "use_custom_colors_block": true,
+            "color_text_block": "#161614",
+            "color_background_block": "#e9e9e9",
+            "color_background_gradient_block": "",
+            "use_overlay": false,
+            "colors_overlay": "#ffffff",
+            "overlay_opacity": 0.3
+          }
+        },
+        "item_Q7h63X": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1088_1.png",
+            "image_position": "object_position_middle_center",
+            "preheading": "New in",
+            "heading": "Advanced Pet GPS Tracker for Peace of Mind",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "light",
+            "use_custom_colors_block": true,
+            "color_text_block": "#161614",
+            "color_background_block": "#e9e9e9",
+            "color_background_gradient_block": "",
+            "use_overlay": false,
+            "colors_overlay": "#ffffff",
+            "overlay_opacity": 0.3
+          }
+        }
+      },
+      "block_order": [
+        "item_bnYcUP",
+        "item_Q7h63X"
+      ],
+      "name": "t:sections.slideshow-v1.presets.name",
+      "settings": {
+        "style": "animation-2",
+        "style_text": "none-style-text",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "layout": "full-width",
+        "max_width": 670,
+        "image_width": "6",
+        "image_height": "adapt",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "enable_controls": false,
+        "animation": "animation-bottom-to-top",
+        "style_slider": "slide-light",
+        "enable_navigation": true,
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 9,
+        "loop": true,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_alignment_mobile": "text-center",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_84CHyn": {
+      "type": "marque",
+      "blocks": {
+        "marque_JJ6ARa": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Wireless Dog Fence System for 2 Dogs - Up to 3500 ft<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_adxXym": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Wireless Dog Fence System for 2 Dogs - Up to 3500 ft<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_TXkBrN": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Wireless Dog Fence System for 2 Dogs - Up to 3500 ft<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_zbzaW9": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Wireless Dog Fence System for 2 Dogs - Up to 3500 ft<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_dDfFy4": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Wireless Dog Fence System for 2 Dogs - Up to 3500 ft<\/p>",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "marque_JJ6ARa",
+        "marque_adxXym",
+        "marque_TXkBrN",
+        "marque_zbzaW9",
+        "marque_dDfFy4"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": true,
+        "label_font_size": "h4",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#f16424",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 80,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_text_9Aeiny": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_eEg3Jx": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wireless Fence <br>Training Collar",
+            "heading_tag": "h2",
+            "heading_size": "h1",
+            "margin_top": 0
+          }
+        },
+        "text_N4yDRn": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Multi-function Wireless<\/strong><\/p>",
+            "margin_top": 3
+          }
+        },
+        "iconwithtext_qRqYLd": {
+          "type": "iconwithtext",
+          "settings": {
+            "margin_top": 3,
+            "image1": "shopify:\/\/shop_images\/icon_b91e7411-6928-42b0-aaf5-2997470443a3.svg",
+            "heading1": "Outdoor Electronic Wireless Dog Fence",
+            "subheading1": "<p>The receiver is the center point of the electronic fence. The boundary moves according to the movement of the remote control.<\/p>",
+            "image2": "shopify:\/\/shop_images\/icon_b91e7411-6928-42b0-aaf5-2997470443a3.svg",
+            "heading2": "6100 Ft Training Distance with 3 Training Modes",
+            "subheading2": "<p>Has three training modes, beep, vibration, and safe static. All can be done on the remote control.<\/p>",
+            "image3": "shopify:\/\/shop_images\/icon_b91e7411-6928-42b0-aaf5-2997470443a3.svg",
+            "heading3": "IPX7 Waterproof Collar",
+            "subheading3": "<p>The collar is made of IPX7 waterproof material, which can easily cope with all kinds of wet and rainy environment.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_eEg3Jx",
+        "text_N4yDRn",
+        "iconwithtext_qRqYLd"
+      ],
+      "settings": {
+        "style_layout": "none",
+        "image": "shopify:\/\/shop_images\/Frame_1089_1.jpg",
+        "label_link": "shopify:\/\/collections\/all",
+        "layout": "container page-width",
+        "image_second": true,
+        "image_width": "50",
+        "image_height": "adapt",
+        "max_width": 700,
+        "image_position": "object_position_middle_center",
+        "text_box_position": "flex-middle-left",
+        "text_alignment": "text-md-start text-lg-start",
+        "enable_controls": false,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "color_background_block": "#e4d9d4",
+        "color_background_gradient_block": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "icon_with_text_zbkzaQ": {
+      "type": "icon-with-text",
+      "blocks": {
+        "card_icon_ANnDrJ": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"48px\" viewbox=\"0 -960 960 960\" width=\"48px\" fill=\"#000\"><path d=\"M343.08-120q-12.04 0-19.87-7.83-7.83-7.82-7.83-19.86v-612.93q0-11.26 7.83-19.48 7.83-8.21 19.87-8.21h69.23V-840h135.38v51.69h69.39q12.07 0 19.8 8.21 7.74 8.22 7.74 19.48v300.7q-80.31 10.77-134.74 72.5-54.42 61.73-54.42 145.34 0 34.93 10.66 65.93 10.65 31 29.8 56.15H343.08Zm3.07-429.08h267.7v-209.23h-267.7v209.23Zm316.93 445.16v-102.23h-52.31l86.15-169.7v102h52.31l-86.15 169.93Z\"><\/path><\/svg>",
+            "heading": "Long Battery Life",
+            "subheading": "<p>Dog training collar standby time up to 185 days(If the electronic fence function is turned on, it can be used for about 84 hours.)<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_P6Myny": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"48px\" viewbox=\"0 -960 960 960\" width=\"48px\" fill=\"#000\"><path d=\"M480.4-120q-75.18 0-140.29-28.34-65.12-28.34-114.25-77.42-49.13-49.08-77.49-114.21Q120-405.11 120-480.37q0-74.49 28.34-140.07 28.34-65.57 77.42-114.2 49.08-48.63 114.21-76.99Q405.11-840 480.37-840q74.49 0 140.07 28.34 65.57 28.34 114.2 76.92 48.63 48.58 76.99 114.26Q840-554.81 840-480.4q0 75.18-28.34 140.29-28.34 65.12-76.92 114.07-48.58 48.94-114.26 77.49Q554.81-120 480.4-120Zm.1-30.77q136.88 0 232.81-96.04 95.92-96.04 95.92-233.69 0-136.88-95.73-232.81-95.74-95.92-233.5-95.92-137.15 0-233.19 95.73-96.04 95.74-96.04 233.5 0 137.15 96.04 233.19 96.04 96.04 233.69 96.04ZM480-480Zm67.31 181.46h30.77v-362.92h-30.77v164.84H413.46v-164.84h-30.77v195.61h164.62v167.31Z\"><\/path><\/svg>",
+            "heading": "4 Channels",
+            "subheading": "<p>Our dog training collar offers 4 channels, allowing you to train up to 4 dogs at once, or control each one individually.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_RBTk7E": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"48px\" viewbox=\"0 -960 960 960\" width=\"48px\" fill=\"#000\"><path d=\"m256.54-642.69-73.46-73.23 22.23-21.46 73.23 73.46-22 21.23Zm208.08-81.93v-104.61h30.76v104.61h-30.76Zm238.84 83.16-22.23-22.23 73.69-73.23 22 22-73.46 73.46ZM400-120v-176.92l-120-120V-560h400v143.08l-120 120V-120H400Zm30.77-30.77h98.46v-159.61l120-120v-98.85H310.77v98.85l120 120v159.61ZM480-340Z\"><\/path><\/svg>",
+            "heading": "2 Modes Flashlight",
+            "subheading": "<p>The dog training remote is also equipped with two flashlight lighting modes so that you can quickly find your far-away dog in the dark.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_yGagCy": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"48px\" viewbox=\"0 -960 960 960\" width=\"48px\" fill=\"#000\"><path d=\"m436.77-370.08 199.54-198.77-21.23-21.77-176.85 176.85-93.31-93.31-22.46 22.46 114.31 114.54ZM480-121.77q-120.77-36.54-200.38-147.88Q200-381 200-519.15v-213.39l280-104.61 280 104.61v213.39q0 138.15-79.62 249.5Q600.77-158.31 480-121.77Zm0-32.77q108.85-34.92 179.04-136.96t70.19-227.65v-192.16L480-804.69l-249.23 93.38v192.16q0 125.61 70.19 227.65T480-154.54Zm0-324.69Z\"><\/path><\/svg>",
+            "heading": "Security Keypad Lock",
+            "subheading": "<p>Our wireless dog fence with a secure keypad lock ensures no unintended signals reach your pup.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "card_icon_ANnDrJ",
+        "card_icon_P6Myny",
+        "card_icon_RBTk7E",
+        "card_icon_yGagCy"
+      ],
+      "name": "t:sections.icon-with-text.presets.name",
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "More Features",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "show_read_more": false,
+        "button_label": "",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "columns_desktop": 4,
+        "columns_tablet": 2,
+        "columns_mobile": "1",
+        "gutter": 4,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "featured_product_fpyy9T": {
+      "type": "featured-product",
+      "blocks": {
+        "title_CtAQGf": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2",
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "inventory_tGaRGz": {
+          "type": "inventory",
+          "settings": {
+            "text_style": "body",
+            "inventory_threshold": 10,
+            "show_inventory_quantity": true
+          }
+        },
+        "price_G9zc9t": {
+          "type": "price",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "variant_picker_XRQH88": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "quantity_selector_zzTEyD": {
+          "type": "quantity_selector",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "buy_buttons_3LhGQX": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        }
+      },
+      "block_order": [
+        "title_CtAQGf",
+        "inventory_tGaRGz",
+        "price_G9zc9t",
+        "variant_picker_XRQH88",
+        "quantity_selector_zzTEyD",
+        "buy_buttons_3LhGQX"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "style_layout": "container container-inner",
+        "product": "wireless-dog-fence-system-for-2-dogs",
+        "secondary_background": false,
+        "media_size": "medium",
+        "media_right": false,
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "use_custom_colors": true,
+        "color_text": "#000000",
+        "color_background": "#e9e9e9",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "quotes_v1_GgJdDf": {
+      "type": "quotes-v1",
+      "blocks": {
+        "quote_Md7bW4": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar_1.jpg",
+            "quote": "<p><em>\"I used to panic when my dog ran off. Now I can find him in seconds!\"<\/em><\/p>",
+            "author": "Emily R.",
+            "info": "dog owner",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_Gb6d3V": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar-3_1.jpg",
+            "quote": "<p><em>\"Easy to set up and super accurate. I love knowing where my pup is.\"<\/em><\/p>",
+            "author": "Amanda T",
+            "info": "pet parent",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_VHwr7y": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar-2_1.jpg",
+            "quote": "<p><em>\"Battery lasts for days and updates are instant. Highly recommended.\"<\/em><\/p>",
+            "author": "Jessica K",
+            "info": "dog owner",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_tx8UHM": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar-1_1.jpg",
+            "quote": "<p><em>\"It gives me peace of mind every time I let my dog off the leash.\"<\/em><\/p>",
+            "author": "pet owner",
+            "info": "Senior Marketing Manager",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "quote_Md7bW4",
+        "quote_Gb6d3V",
+        "quote_VHwr7y",
+        "quote_tx8UHM"
+      ],
+      "name": "t:sections.quotes-v1.presets.name",
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "Testimonials",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-center",
+        "enable_slider": true,
+        "style_slider": "slide-light",
+        "enable_navigation": true,
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": 1,
+        "gutter": 4,
+        "text_alignment": "text-start",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#f6f6f6",
+        "color_background_gradient": "",
+        "enable_parallax": true,
+        "background_image": "shopify:\/\/shop_images\/image_617_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "padding_top": 200,
+        "padding_bottom": 200,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "collapsible_content_e9xCdz": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_FzY6b7": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Does the 3500 ft. 14-grade fencing distance match the table's distance exactly?",
+            "row_content": "<p>Not entirely accurate. The fence distance of 14 levels was tested in an open area, and there may be some small errors in actual use due to environmental disturbances. It is recommended to find the right training level for your dog according to your common environment.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cAgLhi": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Can the training function be used when the X3 is using the fence function?",
+            "row_content": "<p>Yes, fence mode also does not affect the use of sound, vibration, and safe static functions.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hXAbKy": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "When controlling multiple dogs with one remote, is it one button to train all the dogs?",
+            "row_content": "<p>Yes, but with multiple dogs, you can only set the training level uniformly, and all collars are the same sound vibration leve.<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_FzY6b7",
+        "collapsible_row_cAgLhi",
+        "collapsible_row_hXAbKy"
+      ],
+      "name": "t:sections.collapsible-content.presets.name",
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-2",
+        "image": "shopify:\/\/shop_images\/s_1_7e4af4e0-bf47-4f4e-ba40-d39607203120.jpg",
+        "preheading": "",
+        "heading": "Questions & Answers",
+        "subheading": "",
+        "heading_size": "h1",
+        "heading_tag": "h2",
+        "heading_alignment": "text-center",
+        "image_second": true,
+        "image_height": "h-500",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "slideshow_v1_fpMyVR",
+    "marque_84CHyn",
+    "image_with_text_9Aeiny",
+    "icon_with_text_zbkzaQ",
+    "featured_product_fpyy9T",
+    "quotes_v1_GgJdDf",
+    "collapsible_content_e9xCdz"
+  ]
+}

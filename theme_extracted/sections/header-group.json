@@ -1,0 +1,79 @@
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_nR34Tq": {
+          "type": "announcement",
+          "settings": {
+            "text": "",
+            "subtext": "<p>Shop over 180 USD and get a Jump Rope (valued at 29 USD) with your order.<\/p>",
+            "button_link": "shopify:\/\/collections\/all",
+            "use_custom_colors": true,
+            "color_text": "#efefef",
+            "color_background": "#333333",
+            "color_background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_nR34Tq"
+      ],
+      "settings": {
+        "show": true
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "5af78f81-e8b6-4f4c-b2c0-d47333a026c6": {
+          "type": "mega_menu",
+          "settings": {
+            "mega_menu_block_title": "Shop",
+            "mm_dropdown_w": "4",
+            "mm_dropdown_prow": 2,
+            "mm_extra_w": "8",
+            "mm_extra_item_prow": 5,
+            "enable_product_list": true,
+            "product_list": [],
+            "enable_collection_list": true,
+            "collection_list": [
+              "beauty",
+              "cycling",
+              "shoes",
+              "thermoses",
+              "wireless-bluetooth-speaker"
+            ],
+            "enable_html_code": false,
+            "html_code": ""
+          }
+        }
+      },
+      "block_order": [
+        "5af78f81-e8b6-4f4c-b2c0-d47333a026c6"
+      ],
+      "settings": {
+        "main_linklist": "main-menu",
+        "enable_search": true,
+        "enable_account": true,
+        "enable_wishlist": true,
+        "enable_cart": true,
+        "logo_position": "middle-center",
+        "color_text": "#333333",
+        "color_background": "#ffffff",
+        "color_border": "#e2e2e2",
+        "color_background_sub": "#efefef",
+        "color_text_sub": "#000000",
+        "color_background_gradient": "",
+        "padding_top": 2,
+        "padding_bottom": 2
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

@@ -1,0 +1,28 @@
+{% comment %}
+  Shopify Wishlist
+  Usage:
+    - Replace the snippet name ('card-product') with your existing product card snippet
+    - Pass the product object as a snippet variable named 'product'
+{% endcomment %}
+{% render 'card-product',
+  card_product: product,
+  section_id: section.id,
+  image_position: 'object_position_middle_center',
+  image_height: 'h-ratio-1-1',
+  show_quick_add: true,
+  show_secondary_image: true,
+  style_product: 'style-1'
+%}
+
+{% schema %}
+{
+   "name": "Product Card",
+   "tag": "section",
+   "disabled_on": {
+     "groups": [
+       "header",
+       "footer"
+     ]
+   }
+}
+{% endschema %}

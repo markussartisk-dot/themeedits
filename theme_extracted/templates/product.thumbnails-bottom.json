@@ -1,0 +1,441 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "style": "style-2",
+            "margin_top": 0,
+            "margin_bottom": 1
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2",
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "enable_rating_badge_stars": true,
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "inventory_YW7qq3": {
+          "type": "inventory",
+          "disabled": true,
+          "settings": {
+            "text_style": "body",
+            "inventory_threshold": 10,
+            "show_inventory_quantity": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "heading": "",
+            "heading_size": "h2",
+            "enable_length": true,
+            "length": 25,
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "sku_EeriHf": {
+          "type": "sku",
+          "disabled": true,
+          "settings": {
+            "text_style": "body",
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "popup_yeieP4": {
+          "type": "popup",
+          "disabled": true,
+          "settings": {
+            "icon": "bi bi-check",
+            "text": "Size Guide",
+            "page": "data-sharing-opt-out",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "payment_KEmeCE": {
+          "type": "payment",
+          "settings": {
+            "heading": "Secure checkout with",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "icon_with_text_VEdccc": {
+          "type": "icon_with_text",
+          "settings": {
+            "layout": "horizontal",
+            "show_1": true,
+            "icon_1": "bi-check2-circle",
+            "text_1": "90-day risk-free trial",
+            "link_1": "",
+            "show_2": true,
+            "icon_2": "bi-check2-circle",
+            "text_2": "Price match promise",
+            "link_2": "",
+            "show_3": true,
+            "icon_3": "bi-check2-circle",
+            "text_3": "Complimentary shipping & returns",
+            "link_3": "",
+            "show_4": false,
+            "icon_4": "bi bi-check",
+            "text_4": "Icon with text",
+            "link_4": "",
+            "show_5": false,
+            "icon_5": "bi bi-check",
+            "text_5": "Icon with text",
+            "link_5": "",
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "collapsible_row_Bagfqy": {
+          "type": "collapsible-row",
+          "settings": {
+            "style": "style-1",
+            "heading1": "Description",
+            "row_content1": "{{ product.description }}",
+            "page1": "",
+            "heading2": "Shipping Policy",
+            "row_content2": "<p>Orders over $65 and subscriptions ship for free! Orders under $65 have a $5 flat rate shipping fee. Depending on your order value and destination, your order will either ship by USPS First Class\/Priority or UPS Ground.<br\/><br\/>We ships to anywhere in the U.S., including U.S. territories. Currently, international shipping is not offered, but we hope to soon.<\/p>",
+            "page2": "",
+            "heading3": "Returns & Exchanges",
+            "row_content3": "<p>Returns and exchanges are offered within 30 days of purchase on non-perishable items. Note, fruit & herbal infusions are considered perishable barring any item defect and therefore not eligible for return or exchange. Items marked as final sale are non-returnable.<\/p>",
+            "page3": "",
+            "heading4": "",
+            "row_content4": "",
+            "page4": "",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "complementary_rDz3kP": {
+          "type": "complementary",
+          "settings": {
+            "heading": "Pairs well with",
+            "image_height": "adapt",
+            "show_secondary_image": true,
+            "show_vendor": true,
+            "enable_quick_add": true,
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share",
+            "margin_top": 0,
+            "margin_bottom": 1
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "inventory_YW7qq3",
+        "description",
+        "sku_EeriHf",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "popup_yeieP4",
+        "payment_KEmeCE",
+        "icon_with_text_VEdccc",
+        "collapsible_row_Bagfqy",
+        "complementary_rDz3kP",
+        "share"
+      ],
+      "settings": {
+        "media_size": "small",
+        "gallery_layout": "thumbnail_slider",
+        "media_right": false,
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "use_custom_colors": false,
+        "color_text": "#261919",
+        "color_background": "#f9f9f9",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 50,
+        "padding_top": 0,
+        "padding_bottom": 50
+      }
+    },
+    "1746278710a8a7a3b8": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_KG7AHE": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_KG7AHE"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": ""
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "layout": "container page-width",
+        "heading": "YOU MAY ALSO LIKE",
+        "heading_tag": "h2",
+        "heading_size": "h2",
+        "heading_alignment": "text-start",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_tablet": 3,
+        "columns_mobile": "2",
+        "gutter": 4,
+        "image_height": "h-ratio-1-1",
+        "image_position": "object_position_middle_center",
+        "enable_quick_add": true,
+        "use_custom_colors": false,
+        "color_text": "#d53600",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "show_border": true,
+        "color_border": "#ebebeb",
+        "border_radius": 10,
+        "border_width": 1,
+        "border_style": "solid",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_text_DwN3Vk": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_cPBnch": {
+          "type": "heading",
+          "settings": {
+            "heading": "Thermos Bottle",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "margin_top": 0
+          }
+        },
+        "text_AeDbzE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Stay Hot. Stay Cool. Anytime, Anywhere. The Thermos Bottle is engineered with advanced double-wall vacuum insulation to keep your beverages hot or cold <\/p>",
+            "margin_top": 3
+          }
+        },
+        "button_CiJVMx": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop All",
+            "button_link": "#",
+            "button_style": "primary",
+            "margin_top": 3
+          }
+        }
+      },
+      "block_order": [
+        "heading_cPBnch",
+        "text_AeDbzE",
+        "button_CiJVMx"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "style_layout": "none",
+        "image": "shopify:\/\/shop_images\/product-11.jpg",
+        "label_link": "shopify:\/\/collections\/all",
+        "layout": "container page-width",
+        "image_second": false,
+        "image_width": "50",
+        "image_height": "adapt",
+        "max_width": 600,
+        "image_position": "object_position_middle_center",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "enable_controls": false,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "color_background_block": "#ffffff",
+        "color_background_gradient_block": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_text_YJmcxA": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_z9PwVW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Thermos Bottle",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "margin_top": 0
+          }
+        },
+        "text_3YY8ab": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Stay Hot. Stay Cool. Anytime, Anywhere. The Thermos Bottle is engineered with advanced double-wall vacuum insulation to keep your beverages hot or cold <\/p>",
+            "margin_top": 3
+          }
+        },
+        "button_Hd6VTi": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop All",
+            "button_link": "#",
+            "button_style": "primary",
+            "margin_top": 3
+          }
+        }
+      },
+      "block_order": [
+        "heading_z9PwVW",
+        "text_3YY8ab",
+        "button_Hd6VTi"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "style_layout": "none",
+        "image": "shopify:\/\/shop_images\/product-9.jpg",
+        "label_link": "shopify:\/\/collections\/all",
+        "layout": "container page-width",
+        "image_second": true,
+        "image_width": "50",
+        "image_height": "adapt",
+        "max_width": 600,
+        "image_position": "object_position_middle_center",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "enable_controls": false,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "color_background_block": "#ffffff",
+        "color_background_gradient_block": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 90,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "featured_blog_jtKGNR": {
+      "type": "featured-blog",
+      "name": "t:sections.featured-blog.presets.name",
+      "settings": {
+        "blog": "news",
+        "preheading": "",
+        "heading": "NEWS",
+        "subheading": "",
+        "heading_size": "h2",
+        "heading_tag": "h2",
+        "heading_alignment": "text-center",
+        "image_height": "adapt",
+        "image_position": "object_position_middle_center",
+        "post_limit": 3,
+        "title_size": "h5",
+        "blog_show_date": true,
+        "blog_show_excerpt": false,
+        "blog_show_comment": false,
+        "blog_show_read_more": true,
+        "show_view_all": false,
+        "button_style": "primary",
+        "enable_slider": false,
+        "style_slider": "slide-dark",
+        "enable_navigation": true,
+        "enable_pagination": true,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": "1",
+        "gutter": 4,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1746278710a8a7a3b8",
+    "related-products",
+    "image_with_text_DwN3Vk",
+    "image_with_text_YJmcxA",
+    "featured_blog_jtKGNR"
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "sections": {
+    "slideshow_v4_9Jhj7L": {
+      "type": "slideshow-v4",
+      "blocks": {
+        "slide_KDa6Wy": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_25_1.png",
+            "preheading": "",
+            "heading": "First Bike Magic",
+            "heading_size": "h0",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "dark",
+            "product": "kids-bike-with-training-wheels-copy",
+            "use_custom_colors": true,
+            "color_text": "#333333",
+            "color_background": "#ffffff",
+            "color_background_gradient": "",
+            "color_background_shape": "#bedc63"
+          }
+        },
+        "slide_XqEHNr": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_24_1.png",
+            "preheading": "",
+            "heading": "Colorful Cycling Fun",
+            "heading_size": "h0",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "dark",
+            "product": "kids-bike-with-training-wheels",
+            "use_custom_colors": true,
+            "color_text": "#333333",
+            "color_background": "#ffffff",
+            "color_background_gradient": "radial-gradient(rgba(239, 239, 239, 1), rgba(255, 255, 255, 1) 100%)",
+            "color_background_shape": "#f2ab93"
+          }
+        }
+      },
+      "block_order": [
+        "slide_KDa6Wy",
+        "slide_XqEHNr"
+      ],
+      "settings": {
+        "layout": "full-width",
+        "style_slider": "slide-dark",
+        "enable_navigation": true,
+        "navigation_position": "center",
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "progressbar",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "heading_tag": "h2",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_9antqg": {
+      "type": "marque",
+      "blocks": {
+        "marque_VjrhGd": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Trusted Kids Brands<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_tXKYbU": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Quality You Trust<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_H89kEr": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Top Brand Picks<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_y73RVT": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Brands Kids Love<\/p>",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "marque_VjrhGd",
+        "marque_tXKYbU",
+        "marque_H89kEr",
+        "marque_y73RVT"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": true,
+        "label_font_size": "h5",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": true,
+        "color_text": "#333333",
+        "color_background": "#bedc63",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "rich_text_rmWkCH": {
+      "type": "rich-text",
+      "settings": {
+        "layout": "container page-width",
+        "full_width": true,
+        "style": "style-1",
+        "preheading": "About me",
+        "heading": "<p>WE BELIEVE OUR LITTLE RIDERS DESERVE THE BEST<\/p>",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "subheading": "<p>That’s why we craft our bikes using only premium materials and advanced technologies. Each frame is precision-welded with argon, ensuring exceptional strength and clean aesthetics. We finish every bike with four layers of high-grade coating paint the same used in luxury automobiles for outstanding durability and a flawless, eye-catching look. This meticulous process guarantees not only safety that exceeds standards but also a ride that stands out in both performance and style.<\/p>",
+        "button_label": "Shop Now",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "text_alignment": "text-md-center text-lg-center",
+        "text_alignment_mobile": "text-center",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "banner_creative_v1_M3wpdz": {
+      "type": "banner-creative-v1",
+      "blocks": {
+        "card_banner_jYn6Vh": {
+          "type": "card-banner",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_27_1.jpg",
+            "preheading": "New in",
+            "heading": "Height adjustable.",
+            "subheading": "The adjustable seat and handlebar can grow with your kids and make the most of the bike!",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/cycling"
+          }
+        },
+        "card_banner_pNeDDY": {
+          "type": "card-banner",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_26_1.jpg",
+            "preheading": "",
+            "heading": "Sporty design.",
+            "subheading": "Bold, dynamic, and built for action our sporty design combines sleek lines with an aerodynamic frame that inspires confidence and movement.",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/cycling"
+          }
+        }
+      },
+      "block_order": [
+        "card_banner_jYn6Vh",
+        "card_banner_pNeDDY"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "Features",
+        "subheading": "",
+        "heading_size": "h1",
+        "heading_tag": "h3",
+        "image_height": "adapt",
+        "text_alignment": "text-start",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_text_wpDwab": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LfDwmz": {
+          "type": "heading",
+          "settings": {
+            "heading": "Put Together In Minutes",
+            "heading_tag": "h2",
+            "heading_size": "h1",
+            "margin_top": 0
+          }
+        },
+        "text_6tRyGV": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Insert Training Wheel<\/li><li>Insert Handlebar<\/li><li>Insert SeatInsert Pedals<\/li><li>Enjoy Biking<\/li><\/ul>",
+            "margin_top": 3
+          }
+        }
+      },
+      "block_order": [
+        "heading_LfDwmz",
+        "text_6tRyGV"
+      ],
+      "settings": {
+        "style_layout": "none",
+        "image": "shopify:\/\/shop_images\/Frame_31_1.jpg",
+        "label_link": "shopify:\/\/collections\/cycling",
+        "layout": "container page-width",
+        "image_second": false,
+        "image_width": "50",
+        "image_height": "adapt",
+        "max_width": 600,
+        "image_position": "object_position_middle_center",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-start text-lg-start",
+        "enable_controls": false,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "color_background_block": "#ffffff",
+        "color_background_gradient_block": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "banner_parallax_NXGgaD": {
+      "type": "banner-parallax",
+      "settings": {
+        "layout": "full-width",
+        "enable_custom_layout": false,
+        "image": "shopify:\/\/shop_images\/image_91_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "preheading": "New in",
+        "heading": "Their first bike, your lasting memory",
+        "subheading": "<p>Sale Off 30%<\/p>",
+        "time": "",
+        "button_label": "Buy it now",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "enable_scroll": false,
+        "id_scroll": "",
+        "max_width": 760,
+        "image_height": "h-100vh",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "rgba(0,0,0,0)",
+        "color_background_gradient": "",
+        "use_overlay": true,
+        "colors_overlay": "#333333",
+        "overlay_opacity": 0.3,
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "image_height_mobile": "h-mb-600",
+        "text_alignment_mobile": "text-start",
+        "show_border": false,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "featured_collection_v2_YAVUrq": {
+      "type": "featured-collection-v2",
+      "blocks": {
+        "slide_DRP6fG": {
+          "type": "slide",
+          "settings": {
+            "animation": "none",
+            "image": "shopify:\/\/shop_images\/image_98_1.jpg",
+            "preheading": "",
+            "heading": "SALE OFF 50%",
+            "heading2": "",
+            "heading_size": "h0",
+            "subheading": "",
+            "button_label": "Shop All",
+            "button_link": "shopify:\/\/collections\/cycling",
+            "button_style": "light",
+            "text_box_position": "flex-lg-middle-center",
+            "text_alignment": "text-md-center text-lg-center",
+            "use_custom_colors": true,
+            "color_text": "#ffffff",
+            "color_background": "",
+            "color_background_gradient": "",
+            "use_overlay": true,
+            "colors_overlay": "#333333",
+            "overlay_opacity": 0.3,
+            "text_box_position_mobile": "flex-middle-left",
+            "text_alignment_mobile": "text-start"
+          }
+        }
+      },
+      "block_order": [
+        "slide_DRP6fG"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "reverse": false,
+        "collection": "cycling",
+        "style": "style-1",
+        "products_to_show": 8,
+        "show_border": true,
+        "color_border": "#ebebeb",
+        "border_radius": 0,
+        "border_width": 1,
+        "border_style": "solid",
+        "image_height": "adapt",
+        "style_slider": "slide-dark",
+        "enable_navigation": false,
+        "navigation_position": "center",
+        "navigation_icon": "style-1",
+        "enable_pagination": false,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": false,
+        "heading_tag": "h2",
+        "image_height_mobile": "h-mb-500",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "quotes_v2_kxhNX4": {
+      "type": "quotes-v2",
+      "blocks": {
+        "quote_WGL3Wz": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>“My daughter absolutely loves her new bike! It’s sturdy, safe, and the design is just adorable. She rides it every day after school.”<\/p>",
+            "product": "kids-bike-with-training-wheels-copy",
+            "use_custom_colors": true,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_aj4PYV": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>“Great quality and easy to assemble. My 5-year-old learned to ride in just a few days. The training wheels are very stable.”<\/p>",
+            "product": "kids-bike-with-training-wheels",
+            "use_custom_colors": true,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_H99aC7": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>“This bike is perfect for my son. Lightweight but durable, and the bright colors make it easy to spot him at the park.”<\/p>",
+            "product": "kids-bike-protective-gear-set",
+            "use_custom_colors": true,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_iamL3L": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>“We bought this for our grandson’s birthday, and he couldn’t be happier. It’s well-made and feels very secure.”<\/p>",
+            "product": "kids-bike-with-training-wheels",
+            "use_custom_colors": true,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_Ji3YTW": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>“Excellent value for the price! The brakes work well, and the seat adjusts easily as my child grows. Highly recommended.”<\/p>",
+            "product": "kids-bike-with-training-wheels-copy",
+            "use_custom_colors": true,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "quote_WGL3Wz",
+        "quote_aj4PYV",
+        "quote_H99aC7",
+        "quote_iamL3L",
+        "quote_Ji3YTW"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "TESTIMONIALS",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-start",
+        "image": "shopify:\/\/shop_images\/image_96_1.jpg",
+        "image_height": "adapt",
+        "image_second": true,
+        "gutter": 4,
+        "use_custom_colors": true,
+        "color_text": "#000000",
+        "color_background": "#e3e9e3",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "icon_with_text_RNXxFR": {
+      "type": "icon-with-text",
+      "blocks": {
+        "card_icon_MWY6HC": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi-credit-card",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "Secure Payment",
+            "subheading": "<p>Multiple payment methods with full encryption for your safety.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_VXa9nm": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-truck",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "Fast Delivery",
+            "subheading": "<p>Nationwide delivery with trusted logistics partners.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_EBeqUU": {
+          "type": "card-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "bi bi-arrow-repeat",
+            "enable_svg": true,
+            "svg": "",
+            "heading": "Easy Return",
+            "subheading": "<p>Return or exchange within 7-14 days, no questions asked.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_Ebpy68": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi-telephone-inbound",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "24\/7 Support",
+            "subheading": "<p>We're always here to help via phone, email, or chat.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "card_icon_MWY6HC",
+        "card_icon_VXa9nm",
+        "card_icon_EBeqUU",
+        "card_icon_Ebpy68"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "show_read_more": false,
+        "button_label": "Buy it now",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": "1",
+        "gutter": 4,
+        "use_custom_colors": true,
+        "color_text": "#000000",
+        "color_background": "#e3e9e3",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 70,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_QA649i": {
+      "type": "marque",
+      "blocks": {
+        "marque_qNJaz4": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Trusted Kids Brands<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_XF66aN": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Quality You Trust<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_qFHReN": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Top Brand Picks<\/p>",
+            "link": "#"
+          }
+        },
+        "marque_d3ec6k": {
+          "type": "marque",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/icon.svg",
+            "content": "<p>Brands Kids Love<\/p>",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "marque_qNJaz4",
+        "marque_XF66aN",
+        "marque_qFHReN",
+        "marque_d3ec6k"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": true,
+        "label_font_size": "h5",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": true,
+        "color_text": "#333333",
+        "color_background": "#bedc63",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "slideshow_v4_9Jhj7L",
+    "marque_9antqg",
+    "rich_text_rmWkCH",
+    "banner_creative_v1_M3wpdz",
+    "image_with_text_wpDwab",
+    "banner_parallax_NXGgaD",
+    "featured_collection_v2_YAVUrq",
+    "quotes_v2_kxhNX4",
+    "icon_with_text_RNXxFR",
+    "marque_QA649i"
+  ]
+}

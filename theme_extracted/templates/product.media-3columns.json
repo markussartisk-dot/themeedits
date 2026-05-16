@@ -1,0 +1,568 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "style": "style-2",
+            "margin_top": 0,
+            "margin_bottom": 1
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2",
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "enable_rating_badge_stars": true,
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "inventory_YW7qq3": {
+          "type": "inventory",
+          "settings": {
+            "text_style": "body",
+            "inventory_threshold": 10,
+            "show_inventory_quantity": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "heading": "",
+            "heading_size": "h2",
+            "enable_length": true,
+            "length": 25,
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "sku_EeriHf": {
+          "type": "sku",
+          "disabled": true,
+          "settings": {
+            "text_style": "body",
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "popup_yeieP4": {
+          "type": "popup",
+          "disabled": true,
+          "settings": {
+            "icon": "bi bi-check",
+            "text": "Size Guide",
+            "page": "data-sharing-opt-out",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "payment_KEmeCE": {
+          "type": "payment",
+          "settings": {
+            "heading": "Secure checkout with",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "icon_with_text_VEdccc": {
+          "type": "icon_with_text",
+          "settings": {
+            "layout": "horizontal",
+            "show_1": true,
+            "icon_1": "bi-check2-circle",
+            "text_1": "90-day risk-free trial",
+            "link_1": "",
+            "show_2": true,
+            "icon_2": "bi-check2-circle",
+            "text_2": "Price match promise",
+            "link_2": "",
+            "show_3": true,
+            "icon_3": "bi-check2-circle",
+            "text_3": "Complimentary shipping & returns",
+            "link_3": "",
+            "show_4": false,
+            "icon_4": "bi bi-check",
+            "text_4": "Icon with text",
+            "link_4": "",
+            "show_5": false,
+            "icon_5": "bi bi-check",
+            "text_5": "Icon with text",
+            "link_5": "",
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "collapsible_row_Bagfqy": {
+          "type": "collapsible-row",
+          "settings": {
+            "style": "style-1",
+            "heading1": "Description",
+            "row_content1": "{{ product.description }}",
+            "page1": "",
+            "heading2": "Shipping Policy",
+            "row_content2": "<p>Orders over $65 and subscriptions ship for free! Orders under $65 have a $5 flat rate shipping fee. Depending on your order value and destination, your order will either ship by USPS First Class\/Priority or UPS Ground.<br\/><br\/>We ships to anywhere in the U.S., including U.S. territories. Currently, international shipping is not offered, but we hope to soon.<\/p>",
+            "page2": "",
+            "heading3": "Returns & Exchanges",
+            "row_content3": "<p>Returns and exchanges are offered within 30 days of purchase on non-perishable items. Note, fruit & herbal infusions are considered perishable barring any item defect and therefore not eligible for return or exchange. Items marked as final sale are non-returnable.<\/p>",
+            "page3": "",
+            "heading4": "",
+            "row_content4": "",
+            "page4": "",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "complementary_rDz3kP": {
+          "type": "complementary",
+          "settings": {
+            "heading": "Pairs well with",
+            "image_height": "adapt",
+            "show_secondary_image": true,
+            "show_vendor": true,
+            "enable_quick_add": true,
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share",
+            "margin_top": 0,
+            "margin_bottom": 1
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "inventory_YW7qq3",
+        "description",
+        "sku_EeriHf",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "popup_yeieP4",
+        "payment_KEmeCE",
+        "icon_with_text_VEdccc",
+        "collapsible_row_Bagfqy",
+        "complementary_rDz3kP",
+        "share"
+      ],
+      "settings": {
+        "media_size": "small",
+        "gallery_layout": "three_columns",
+        "media_right": false,
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#fff4f0",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 50,
+        "padding_top": 0,
+        "padding_bottom": 50
+      }
+    },
+    "1746278710a8a7a3b8": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DXhqTH": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DXhqTH"
+      ],
+      "custom_css": [
+        ".shopify-app-block {}"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": ""
+      }
+    },
+    "marque_AxCzE6": {
+      "type": "marque",
+      "blocks": {
+        "marque_qVJfpH": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Glow Naturally Every Day<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_Q7bMeP": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Beauty Begins with Self Care<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_8xHzix": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Beauty Begins with Self Care<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_JWbcq7": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Glow Naturally Every Day<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        }
+      },
+      "block_order": [
+        "marque_qVJfpH",
+        "marque_Q7bMeP",
+        "marque_8xHzix",
+        "marque_JWbcq7"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 44,
+        "reverse": true,
+        "label_font_size": "h6",
+        "height_image": "icon-h-small",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#e49032",
+        "color_background_gradient": "",
+        "margin_top": 20,
+        "margin_bottom": 50,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "layout": "container page-width",
+        "heading": "YOU MAY ALSO LIKE",
+        "heading_tag": "h2",
+        "heading_size": "h3",
+        "heading_alignment": "text-start",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_tablet": 3,
+        "columns_mobile": "2",
+        "gutter": 4,
+        "image_height": "h-ratio-1-1",
+        "image_position": "object_position_middle_center",
+        "enable_quick_add": true,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "show_border": true,
+        "color_border": "#ebebeb",
+        "border_radius": 10,
+        "border_width": 1,
+        "border_style": "solid",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 50,
+        "padding_bottom": 60,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_fteHJV": {
+      "type": "marque",
+      "blocks": {
+        "marque_q4YJb4": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Glow Naturally Every Day<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_KCRnKd": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Beauty Begins with Self Care<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_376CzJ": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Beauty Begins with Self Care<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_MaezHa": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Glow Naturally Every Day<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        }
+      },
+      "block_order": [
+        "marque_q4YJb4",
+        "marque_KCRnKd",
+        "marque_376CzJ",
+        "marque_MaezHa"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 44,
+        "reverse": false,
+        "label_font_size": "h6",
+        "height_image": "icon-h-small",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#e49032",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_text_DwN3Vk": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_k9hDDp": {
+          "type": "caption",
+          "settings": {
+            "caption": "Luna Roller",
+            "margin_top": 3
+          }
+        },
+        "heading_cPBnch": {
+          "type": "heading",
+          "settings": {
+            "heading": "Experience Luxury in Daily Skincare",
+            "heading_tag": "h2",
+            "heading_size": "h1",
+            "margin_top": 0
+          }
+        },
+        "button_CiJVMx": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "#",
+            "button_style": "primary",
+            "margin_top": 3
+          }
+        }
+      },
+      "block_order": [
+        "caption_k9hDDp",
+        "heading_cPBnch",
+        "button_CiJVMx"
+      ],
+      "settings": {
+        "style_layout": "none",
+        "image": "shopify:\/\/shop_images\/image_135_1.jpg",
+        "label_link": "shopify:\/\/collections\/all",
+        "layout": "container page-width",
+        "image_second": false,
+        "image_width": "50",
+        "image_height": "adapt",
+        "max_width": 500,
+        "image_position": "object_position_middle_center",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "enable_controls": false,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "color_background_block": "#ffffff",
+        "color_background_gradient_block": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_text_YJmcxA": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_z9PwVW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Elevate Your Skincare with Quartz",
+            "heading_tag": "h2",
+            "heading_size": "h1",
+            "margin_top": 0
+          }
+        },
+        "button_Hd6VTi": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "#",
+            "button_style": "primary",
+            "margin_top": 3
+          }
+        }
+      },
+      "block_order": [
+        "heading_z9PwVW",
+        "button_Hd6VTi"
+      ],
+      "settings": {
+        "style_layout": "none",
+        "image": "shopify:\/\/shop_images\/image_136_1.jpg",
+        "label_link": "shopify:\/\/collections\/all",
+        "layout": "container page-width",
+        "image_second": true,
+        "image_width": "50",
+        "image_height": "adapt",
+        "max_width": 500,
+        "image_position": "object_position_middle_center",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "enable_controls": false,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "color_background_block": "#ffffff",
+        "color_background_gradient_block": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "collapsible_content_NJWgir": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_FzDA6w": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "What is your return and refund policy?",
+            "row_content": "<p>We accept returns within 14 days of purchase. Items must be unused and in their original packaging. Once we receive and inspect the returned item, we will process your refund within 5-7 business days. Shipping fees are non-refundable.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_qjmpQj": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Do you offer free shipping or have any shipping fees?",
+            "row_content": "<p>We offer free shipping on all orders over $50. For orders under $50, a flat shipping fee of $5 applies. Shipping costs will be calculated at checkout based on your location and the items in your cart.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_QNT8Wp": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "How long does it take to process and ship my order?",
+            "row_content": "<p>Orders are processed within 1-2 business days. Standard shipping usually takes 3-7 business days depending on your location. You will receive a confirmation email with tracking information once your order has been shipped.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_pC3bEP": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Do you offer any warranties or guarantees on your products?",
+            "row_content": "<p>Yes, we offer a 30-day satisfaction guarantee. If you're not happy with your purchase, you can return it for a refund or exchange. Some products may also come with a manufacturer warranty-please check the product page for specific details.<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_FzDA6w",
+        "collapsible_row_qjmpQj",
+        "collapsible_row_QNT8Wp",
+        "collapsible_row_pC3bEP"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-2",
+        "image": "shopify:\/\/shop_images\/Frame_13_1.jpg",
+        "preheading": "FAQs",
+        "heading": "You Asked, We Answered",
+        "subheading": "",
+        "heading_size": "h1",
+        "heading_tag": "h2",
+        "heading_alignment": "text-center",
+        "image_second": true,
+        "image_height": "h-450",
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#fff4f0",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1746278710a8a7a3b8",
+    "marque_AxCzE6",
+    "related-products",
+    "marque_fteHJV",
+    "image_with_text_DwN3Vk",
+    "image_with_text_YJmcxA",
+    "collapsible_content_NJWgir"
+  ]
+}

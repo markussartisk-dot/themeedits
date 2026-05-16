@@ -1,0 +1,625 @@
+{
+  "sections": {
+    "slideshow_CK96Wx": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_dDxEzz": {
+          "type": "slide",
+          "settings": {
+            "animation": "animation-bottom-to-top",
+            "image": "shopify:\/\/shop_images\/s_1.jpg",
+            "preheading": "New in",
+            "heading": "Hot. Cold.",
+            "heading2": "Just Right",
+            "heading_size": "h0",
+            "subheading": "<p>Your perfect drink anytime & anywhere<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "#shopnow",
+            "button_style": "primary",
+            "text_box_position": "flex-lg-middle-right",
+            "text_alignment": "text-md-center text-lg-center",
+            "use_custom_colors": true,
+            "color_text": "#ffffff",
+            "color_background": "",
+            "color_background_gradient": "",
+            "use_overlay": false,
+            "colors_overlay": "#ffffff",
+            "overlay_opacity": 0.3,
+            "text_box_position_mobile": "flex-middle-center",
+            "text_alignment_mobile": "text-center"
+          }
+        },
+        "slide_8PrXb9": {
+          "type": "slide",
+          "settings": {
+            "animation": "animation-bottom-to-top",
+            "image": "shopify:\/\/shop_images\/Frame_8_1.jpg",
+            "preheading": "New in",
+            "heading": "Premium",
+            "heading2": "Thermal Bottle",
+            "heading_size": "h0",
+            "subheading": "<p>Your perfect drink anytime & anywhere<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "#shopnow",
+            "button_style": "primary",
+            "text_box_position": "flex-lg-middle-left",
+            "text_alignment": "text-md-start text-lg-start",
+            "use_custom_colors": true,
+            "color_text": "#ffffff",
+            "color_background": "",
+            "color_background_gradient": "",
+            "use_overlay": false,
+            "colors_overlay": "#ffffff",
+            "overlay_opacity": 0.3,
+            "text_box_position_mobile": "flex-middle-center",
+            "text_alignment_mobile": "text-center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_dDxEzz",
+        "slide_8PrXb9"
+      ],
+      "settings": {
+        "layout": "full-width",
+        "style_layout": "none-style-layout",
+        "style_text": "none-style-text",
+        "image_height": "h-800",
+        "style_slider": "slide-light",
+        "enable_navigation": true,
+        "navigation_position": "center",
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "heading_tag": "h2",
+        "image_height_mobile": "h-mb-500",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "rich_text_ithUnQ": {
+      "type": "rich-text",
+      "settings": {
+        "layout": "container page-width",
+        "full_width": false,
+        "style": "style-2",
+        "preheading": "Our Story",
+        "heading": "<p>Can a bottle do more than just hold water?<\/p>",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "subheading": "<p>At Noew, we set out to design a thermal bottle that inspires people to drink better, live greener, and move smarter. Every bottle we make reflects our commitment to quality, sustainability, and timeless design. Join us on this journey to make hydration beautiful, one bottle at a time.<\/p>",
+        "button_label": "About Me",
+        "button_link": "shopify:\/\/pages\/about-us",
+        "button_style": "outline-dark",
+        "text_alignment": "text-md-center text-lg-center",
+        "text_alignment_mobile": "text-center",
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "icon_with_text_v2_gLPKja": {
+      "type": "icon-with-text-v2",
+      "blocks": {
+        "card_icon_MknVcj": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"24px\" viewbox=\"0 -960 960 960\" width=\"24px\" fill=\"#1f1f1f\"><path d=\"M460-140v-315.92q-56.31 0-107.62-21.04-51.3-21.04-90.92-60.66-39.61-39.61-60.15-91.38-20.54-51.77-20.54-107.92v-40h40q55.07 0 106.63 21.49 51.57 21.49 90.91 60.97 31.77 31.77 51.5 72.23 19.73 40.46 26.11 85.54 8.85-17 19.85-31.96 11-14.97 24.92-28.89 39.51-39.47 91.32-60.97Q683.81-680 740-680h40v40q0 56.22-21.52 108.04-21.51 51.83-61.04 91.36-39.52 39.52-90.32 60.06Q556.31-360 500-360v220h-40Zm.77-356.92q0-48-18.5-91.5t-52.5-77.5q-34-34-77.5-52.5t-91.5-18.5q0 48 18 92t52 78q34 34 78 52t92 18ZM500-400q48 0 91.5-18t77.5-52q34-34 52.5-78t18.5-92q-48 0-92 18.5T570-569q-34 34-52 77.5T500-400Zm0 0Zm-39.23-96.92Z\"><\/path><\/svg>",
+            "heading": "BPA Free",
+            "subheading": ""
+          }
+        },
+        "card_icon_G8kDUj": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"24px\" viewbox=\"0 -960 960 960\" width=\"24px\" fill=\"#1f1f1f\"><path d=\"M480-424.62 80.77-632.31 480-840l400 207.69-400 207.69Zm0 152.31L103.77-467.77l41.69-22.92L480-317.92l335.31-172.77L857-467.77 480-272.31ZM480-120 103.77-315.46l41.69-22.92L480-165.62l335.31-172.76L857-315.46 480-120Zm0-350.23 316.85-162.08L480-794.38 163.92-632.31 480-470.23Zm.77-162.08Z\"><\/path><\/svg>",
+            "heading": "Double Wall Vacuum Insulated",
+            "subheading": ""
+          }
+        },
+        "card_icon_HKWdb6": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"24px\" viewbox=\"0 -960 960 960\" width=\"24px\" fill=\"#1f1f1f\"><path d=\"M488.69-212.31q8.93-1 13.96-6.15 5.04-5.16 5.04-12.43 0-8.49-5.75-13.15-5.76-4.65-14.71-3.65-41 3-91.61-25.58Q345-301.85 333-368.85q-2-9.46-6.65-14.15-4.66-4.69-11.81-4.69-7.85 0-13.39 5.88-5.53 5.89-3.3 17.58 15.46 83.31 76.92 119.23t113.92 32.69ZM479.86-120q-119.94 0-199.9-82.54Q200-285.07 200-408q0-86.15 69.5-190.58Q339-703 480-827.69 621-703 690.5-598.58 760-494.15 760-408q0 122.93-80.1 205.46Q599.79-120 479.86-120Zm.14-40q104 0 172-70.5T720-408q0-73-60.5-165T480-774Q361-665 300.5-573T240-408q0 107 68 177.5T480-160Zm0-313.85Z\"><\/path><\/svg>",
+            "heading": "Leak-proof",
+            "subheading": ""
+          }
+        },
+        "card_icon_dtXyWU": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"24px\" viewbox=\"0 -960 960 960\" width=\"24px\" fill=\"#1f1f1f\"><path d=\"M601.62-540H398.38q-2.69 18.15-11.61 34.27Q377.85-489.62 364-477l26.69 294.69q1.54 9.23 8.08 15.77 6.54 6.54 16.54 6.54h169.38q10 0 16.54-6.54 6.54-6.54 8.08-15.77L636-477q-13.85-12.85-22.77-28.85T601.62-540ZM382-680l-11 44q10.08 12.62 17.5 26.62 7.42 14 9.88 29.38h203.24q2.46-15.38 9.5-29.77Q618.15-624.15 629-636l-11-44H382Zm33.04 560q-24.58 0-43.25-16.56-18.66-16.56-21.1-41.59l-27.92-302.93q-1-7.43 2.35-13.75 3.34-6.32 9.26-11.32 11.85-10.39 18.24-24.31 6.38-13.92 6.38-29.19 0-13.73-4.77-26.62-4.77-12.88-14.31-22.5-6.15-5-8.84-12.42-2.7-7.43-.46-14.58l14.46-59.61q2.23-10.93 11.35-17.77 9.12-6.85 20.72-6.85H480v-58.46h-60v-40h160v40h-60V-720h102.85q11.45 0 20.03 6.56 8.59 6.57 11.04 18.06l14.7 58.07q2.23 7.16-.47 14.58-2.69 7.42-8.84 12.42-9.54 9.39-14.43 22.16-4.88 12.77-4.88 26.38 0 15.62 6.27 29.65 6.27 14.04 17.58 24.43 5.92 5 9.38 11.32 3.46 6.32 2.46 13.75l-26.38 303.47q-2.43 25.12-21 42.13Q609.73-120 584.69-120H415.04ZM500-540Zm0-40Z\"><\/path><\/svg>",
+            "heading": "Non Sweat",
+            "subheading": ""
+          }
+        },
+        "card_icon_VRyHAG": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"24px\" viewbox=\"0 -960 960 960\" width=\"24px\" fill=\"#1f1f1f\"><path d=\"M743.08-85.38q-11.93 0-21.08-5.85-9.15-5.85-14.08-16.31Q590.77-128 503.27-213.62q-87.5-85.61-122.96-215.46-106 42.7-169.69 130.58-63.7 87.88-69.85 198.5h-40q4.61-127.08 76.96-225.54t193.81-144.31q-21-104.23-8.5-194.8 12.5-90.58 57.73-147.58-1.54-3.08-2.69-6.15-1.16-3.08-1.16-6.93.46-16.31 12.08-27.81t27.92-11.5q16.54 0 28.27 11.74 11.73 11.73 11.73 28.26 0 16.54-11.73 28.27t-28.27 11.73h-3.61q-1.62 0-3.85-1-29.69 40.39-41.92 92.66-12.23 52.27-7.77 124.19 13.08-33.08 37.65-56.42 24.58-23.35 59.66-38.27 29.23-11.85 64.88-17.42 35.66-5.58 78.27-4.89 5.69-8 13.77-13.04 8.08-5.04 18.31-5.04 16.54 0 28.27 11.73 11.73 11.74 11.73 28.27 0 16.54-11.73 28.27t-28.27 11.73q-11.69 0-20.96-5.73-9.27-5.73-14.2-16.19-39.92-.46-72.73 4.73-32.8 5.19-58.34 16.27-43.62 18.39-64.58 53.39t-20.81 86.3q31.08-8.07 62.12-11.88 31.04-3.81 73.19-3.81 5.69-8.46 14.12-13.85 8.42-5.38 19.11-5.38 16.54 0 28.27 11.73T629.23-480q0 16.54-11.73 28.27T589.23-440q-11.46 0-20.27-5.38-8.81-5.39-13.73-15.39-40.69 0-70.31 3.81-29.61 3.81-60 12.65 11.46 51.69 56.39 77.77 44.92 26.08 124.38 26.54 23.62.46 50.96-1.77 27.35-2.23 55.97-6.69 4.92-10.92 14.69-17.39 9.77-6.46 21.92-6.46 16.54 0 28.27 11.73t11.73 28.27q0 16.54-11.73 28.27t-28.27 11.73q-9.23 0-16.96-4.15-7.73-4.16-13.42-11.69-30.16 4.46-57.27 6.8-27.12 2.35-50.73 2.35-46.7 0-83.85-9.15-37.15-9.16-64.77-28.23 41.08 77.46 105.58 126.34 64.5 48.89 142.96 62.96 5.69-8.77 13.88-13.54 8.2-4.76 18.43-4.76 16.54 0 28.27 11.73t11.73 28.27q0 16.53-11.73 28.26-11.73 11.74-28.27 11.74Z\"><\/path><\/svg>",
+            "heading": "Carrying Strap",
+            "subheading": ""
+          }
+        },
+        "card_icon_pJJQxA": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-check",
+            "enable_svg": true,
+            "svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" height=\"24px\" viewbox=\"0 -960 960 960\" width=\"24px\" fill=\"#1f1f1f\"><path d=\"M240-190.77q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm240 0q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm240 0q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm-480-240q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm240 0q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm240 0q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm-480-240q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm240 0q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Zm240 0q-20.31 0-34.77-14.46-14.46-14.46-14.46-34.77 0-20.31 14.46-34.77 14.46-14.46 34.77-14.46 20.31 0 34.77 14.46 14.46 14.46 14.46 34.77 0 20.31-14.46 34.77-14.46 14.46-34.77 14.46Z\"><\/path><\/svg>",
+            "heading": "18\/8 Stainless Steel",
+            "subheading": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_icon_MknVcj",
+        "card_icon_G8kDUj",
+        "card_icon_HKWdb6",
+        "card_icon_dtXyWU",
+        "card_icon_VRyHAG",
+        "card_icon_pJJQxA"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "Features",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-start",
+        "image": "shopify:\/\/shop_images\/Frame_9_2.jpg",
+        "show_read_more": false,
+        "button_label": "Buy it now",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": "2",
+        "gutter": 4,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_c7pNFV": {
+      "type": "marque",
+      "blocks": {
+        "marque_LhEEEA": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>BPA-FREE & BPS-FREE MATERIALS<\/p>",
+            "link": ""
+          }
+        },
+        "marque_dW7aLY": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>BPA-FREE & BPS-FREE MATERIALS<\/p>",
+            "link": ""
+          }
+        },
+        "marque_AigHTn": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>BPA-FREE & BPS-FREE MATERIALS<\/p>",
+            "link": ""
+          }
+        },
+        "marque_R76zRD": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>BPA-FREE & BPS-FREE MATERIALS<\/p>",
+            "link": ""
+          }
+        },
+        "marque_MyBXRt": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>BPA-FREE & BPS-FREE MATERIALS<\/p>",
+            "link": ""
+          }
+        },
+        "marque_YrUqLm": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>BPA-FREE & BPS-FREE MATERIALS<\/p>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "marque_LhEEEA",
+        "marque_dW7aLY",
+        "marque_AigHTn",
+        "marque_R76zRD",
+        "marque_MyBXRt",
+        "marque_YrUqLm"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 30,
+        "reverse": false,
+        "label_font_size": "h6",
+        "height_image": "icon-h-medium",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#0e0e0e",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "image_with_text_igMCEV": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_dgfciW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Silicone Gasket Leak Proof Seal",
+            "heading_tag": "h2",
+            "heading_size": "h0",
+            "margin_top": 0
+          }
+        },
+        "text_k9ERqU": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Engineered with a high-quality silicone gasket that creates a tight, leak-proof seal  ensuring no spills, no mess, and total peace of mind whether you're on the move, at the gym, or commuting. Perfect for tossing into bags without worrying about leaks.<\/p>",
+            "margin_top": 3
+          }
+        },
+        "button_kxC4HA": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "#shopnow",
+            "button_style": "primary",
+            "margin_top": 3
+          }
+        }
+      },
+      "block_order": [
+        "heading_dgfciW",
+        "text_k9ERqU",
+        "button_kxC4HA"
+      ],
+      "settings": {
+        "style_layout": "none",
+        "image": "shopify:\/\/shop_images\/image_53_1.jpg",
+        "label_link": "#shopnow",
+        "layout": "container page-width",
+        "image_second": true,
+        "image_width": "33",
+        "image_height": "adapt",
+        "max_width": 500,
+        "image_position": "object_position_middle_center",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "enable_controls": false,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#a56f24",
+        "color_background_gradient": "",
+        "color_background_block": "rgba(0,0,0,0)",
+        "color_background_gradient_block": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "banner_parallax_kkW66t": {
+      "type": "banner-parallax",
+      "settings": {
+        "layout": "full-width",
+        "enable_custom_layout": false,
+        "image": "shopify:\/\/shop_images\/ss_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "preheading": "Features",
+        "heading": "Express YourseIf in Color",
+        "subheading": "<p>Our bottles come in a wide spectrum of shades,<\/p><p> so you can stay hydrated in style your way.<\/p>",
+        "time": "",
+        "button_label": "Shop Now",
+        "button_link": "#shopnow",
+        "button_style": "light",
+        "enable_scroll": false,
+        "id_scroll": "",
+        "max_width": 630,
+        "image_height": "h-700",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "rgba(0,0,0,0)",
+        "color_background_gradient": "",
+        "use_overlay": true,
+        "colors_overlay": "#0e0e0e",
+        "overlay_opacity": 0.3,
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "image_height_mobile": "h-mb-400",
+        "text_alignment_mobile": "text-start",
+        "show_border": false,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "featured_product_dd8bdc": {
+      "type": "featured-product",
+      "blocks": {
+        "title_q76Tmn": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1",
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "judge_me_reviews_preview_badge_homepage_jwzEEA": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge_homepage\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "product": "thermos-bottle"
+          }
+        },
+        "price_icQFVW": {
+          "type": "price",
+          "settings": {
+            "margin_top": 2,
+            "margin_bottom": 2
+          }
+        },
+        "variant_picker_M4wnar": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "quantity_selector_ixLgPj": {
+          "type": "quantity_selector",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "buy_buttons_MgChtA": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        }
+      },
+      "block_order": [
+        "title_q76Tmn",
+        "judge_me_reviews_preview_badge_homepage_jwzEEA",
+        "price_icQFVW",
+        "variant_picker_M4wnar",
+        "quantity_selector_ixLgPj",
+        "buy_buttons_MgChtA"
+      ],
+      "settings": {
+        "style_layout": "container container-inner",
+        "product": "thermos-bottle",
+        "secondary_background": false,
+        "media_size": "small",
+        "media_right": false,
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "use_custom_colors": false,
+        "color_text": "#000000",
+        "color_background": "#f2f2f2",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "shopnow",
+        "custom_class": ""
+      }
+    },
+    "quotes_v1_M8TcAg": {
+      "type": "quotes-v1",
+      "blocks": {
+        "quote_nw6LAE": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar_1.jpg",
+            "quote": "<h2>“This thermos has completely changed how I drink coffee. It keeps my coffee hot for hours, doesn’t leak in my bag, and looks stylish too. I carry it everywhere I go!”<\/h2>",
+            "author": "Emily Carter,",
+            "info": "Graphic Designer",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_P8rr6r": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar-1_1.jpg",
+            "quote": "<h2>“I bought this bottle for work, and now I can’t go a day without it. It keeps my tea warm till late afternoon and fits perfectly in my car’s cup holder. Very convenient!”<\/h2>",
+            "author": "Daniel Brooks",
+            "info": "Software Engineer",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_hgQbXY": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar-3_1.jpg",
+            "quote": "<h2>“Bought this for a camping trip, and it was amazing. Kept my coffee hot overnight in cold weather. The build quality is excellent, and it held up to rough use outdoors.”<\/h2>",
+            "author": "Chloe Anderson",
+            "info": "Architect",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        },
+        "quote_9HKCnE": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify:\/\/shop_images\/avatar-2_1.jpg",
+            "quote": "<h2>“Perfect for the gym or office. I use it for protein shakes and iced tea. Everything stays cold for hours, and it never leaks in my bag. I recommend it to everyone I know.”<\/h2>",
+            "author": "Thomas Bennett",
+            "info": "Business Analyst",
+            "use_custom_colors": false,
+            "color_text": "#000000",
+            "color_background": "#ffffff",
+            "color_background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "quote_nw6LAE",
+        "quote_P8rr6r",
+        "quote_hgQbXY",
+        "quote_9HKCnE"
+      ],
+      "settings": {
+        "layout": "container container-inner",
+        "preheading": "Testimonials",
+        "heading": "Customer Say",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-center",
+        "enable_slider": true,
+        "style_slider": "slide-light",
+        "enable_navigation": true,
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "columns_desktop": 1,
+        "columns_tablet": 1,
+        "columns_mobile": 1,
+        "gutter": 4,
+        "text_alignment": "text-center",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#ececec",
+        "color_background_gradient": "",
+        "enable_parallax": true,
+        "background_image": "shopify:\/\/shop_images\/blog.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "featured_blog_qPW8fC": {
+      "type": "featured-blog",
+      "settings": {
+        "blog": "news",
+        "preheading": "News",
+        "heading": "Latest Stories",
+        "subheading": "",
+        "heading_size": "h1",
+        "heading_tag": "h2",
+        "heading_alignment": "text-center",
+        "image_height": "adapt",
+        "image_position": "object_position_middle_center",
+        "post_limit": 3,
+        "title_size": "h5",
+        "blog_show_date": true,
+        "blog_show_excerpt": false,
+        "blog_show_comment": false,
+        "blog_show_read_more": true,
+        "show_view_all": true,
+        "button_style": "primary",
+        "enable_slider": false,
+        "style_slider": "slide-dark",
+        "enable_navigation": true,
+        "enable_pagination": true,
+        "slider_visual": "bullets",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": "1",
+        "gutter": 4,
+        "use_custom_colors": false,
+        "color_text": "#c15a32",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "slideshow_CK96Wx",
+    "rich_text_ithUnQ",
+    "icon_with_text_v2_gLPKja",
+    "marque_c7pNFV",
+    "image_with_text_igMCEV",
+    "banner_parallax_kkW66t",
+    "featured_product_dd8bdc",
+    "quotes_v1_M8TcAg",
+    "featured_blog_qPW8fC"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-register",
+      "settings": {
+        "banner_image": "shopify:\/\/shop_images\/Frame_55_1.jpg",
+        "margin_top": 0,
+        "margin_bottom": 70,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

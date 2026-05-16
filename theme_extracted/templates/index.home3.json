@@ -1,0 +1,596 @@
+{
+  "sections": {
+    "slideshow_v1_XaRh7z": {
+      "type": "slideshow-v1",
+      "blocks": {
+        "item_pKgpHi": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_135_1.jpg",
+            "image_position": "object_position_middle_center",
+            "preheading": "Sale Off 60%",
+            "heading": "Experience Luxury in Daily Skincare",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+            "button_style": "primary",
+            "use_custom_colors_block": true,
+            "color_text_block": "#f16424",
+            "color_background_block": "#fff4f0",
+            "color_background_gradient_block": "",
+            "use_overlay": false,
+            "colors_overlay": "#ffffff",
+            "overlay_opacity": 0.1
+          }
+        },
+        "item_DqHUFz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_136_1.jpg",
+            "image_position": "object_position_middle_center",
+            "preheading": "Sale Off 60%",
+            "heading": "Elevate Your Skincare with Quartz",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+            "button_style": "primary",
+            "use_custom_colors_block": true,
+            "color_text_block": "#f16424",
+            "color_background_block": "#fff4f0",
+            "color_background_gradient_block": "",
+            "use_overlay": true,
+            "colors_overlay": "#f7f7f7",
+            "overlay_opacity": 0.1
+          }
+        }
+      },
+      "block_order": [
+        "item_pKgpHi",
+        "item_DqHUFz"
+      ],
+      "settings": {
+        "style_text": "none-style-text",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "layout": "full-width",
+        "max_width": 600,
+        "image_width": "7",
+        "image_height": "h-700",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-start text-lg-start",
+        "enable_controls": false,
+        "animation": "animation-bottom-to-top",
+        "style_slider": "slide-light",
+        "enable_navigation": false,
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_alignment_mobile": "text-center",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "marque_4V3fdj": {
+      "type": "marque",
+      "blocks": {
+        "marque_CMMbky": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Glow Naturally Every Day<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_ke6eja": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Beauty Begins with Self Care<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_Jc6Ppf": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Beauty Begins with Self Care<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "marque_LFFFg4": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>Glow Naturally Every Day<\/p>",
+            "link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        }
+      },
+      "block_order": [
+        "marque_CMMbky",
+        "marque_ke6eja",
+        "marque_Jc6Ppf",
+        "marque_LFFFg4"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "time": 44,
+        "reverse": true,
+        "label_font_size": "h6",
+        "height_image": "icon-h-small",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "#e49032",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "compare_M8MeXM": {
+      "type": "compare",
+      "settings": {
+        "layout": "container container-inner",
+        "width_image": 8,
+        "image1": "shopify:\/\/shop_images\/Frame_11_1.jpg",
+        "image2": "shopify:\/\/shop_images\/Frame_12_1.jpg",
+        "icon": "shopify:\/\/shop_images\/icon_2.png",
+        "preheading": "",
+        "heading": "Real Results",
+        "heading_size": "h1",
+        "heading_tag": "h2",
+        "subheading": "",
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "counter_yq9MxP": {
+      "type": "counter",
+      "blocks": {
+        "item_kXNqiW": {
+          "type": "item",
+          "settings": {
+            "number": "10000",
+            "info_number": "+",
+            "enable_star": false,
+            "heading": "Happy Customers"
+          }
+        },
+        "item_8FckfA": {
+          "type": "item",
+          "settings": {
+            "number": "95",
+            "info_number": "%",
+            "enable_star": false,
+            "heading": "Noticed Smoother Skin"
+          }
+        },
+        "item_7EwNfX": {
+          "type": "item",
+          "settings": {
+            "number": "100",
+            "info_number": "%",
+            "enable_star": false,
+            "heading": "Natural Stone"
+          }
+        },
+        "item_PVrE7i": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "number": "5",
+            "info_number": "★",
+            "enable_star": false,
+            "heading": "Average Rating"
+          }
+        }
+      },
+      "block_order": [
+        "item_kXNqiW",
+        "item_8FckfA",
+        "item_7EwNfX",
+        "item_PVrE7i"
+      ],
+      "settings": {
+        "layout": "container container-inner",
+        "style": "style-v1",
+        "preheading": "",
+        "heading": "",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-start",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": 2,
+        "gutter": 4,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "enable_parallax": false,
+        "type": "scroll",
+        "speed": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "multicolumn_9PcUUA": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_kVWrbL": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_13_1.jpg",
+            "preheading": "",
+            "heading": "",
+            "subheading": "Handcraft Made with 100% Natural Stone",
+            "button_label": "",
+            "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+            "button_style": "primary"
+          }
+        },
+        "column_dcgpcD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_14_1.jpg",
+            "preheading": "",
+            "heading": "",
+            "subheading": "Roller Noiseless & Smooth Rolling with Thicker & Stronger Handle",
+            "button_label": "",
+            "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+            "button_style": "primary"
+          }
+        },
+        "column_76FKwY": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_15_1.jpg",
+            "preheading": "",
+            "heading": "",
+            "subheading": "A design Collaboration With Top Designers",
+            "button_label": "",
+            "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "column_kVWrbL",
+        "column_dcgpcD",
+        "column_76FKwY"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-3",
+        "icon": "shopify:\/\/shop_images\/icon_2.png",
+        "preheading": "",
+        "heading": "Born From Nature",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-center",
+        "image_width": "75",
+        "image_height": "adapt",
+        "text_alignment": "text-center",
+        "heading_size_card": "h5",
+        "heading_tag_card": "h2",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "gutter": 4,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#fff4f0",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "padding_top": 90,
+        "padding_bottom": 20,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "multirow_mymW4D": {
+      "type": "multirow",
+      "blocks": {
+        "item_6WAYHk": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_16_1.jpg",
+            "image_position": "object_position_middle_center",
+            "icon": "shopify:\/\/shop_images\/icon_2.png",
+            "preheading": "",
+            "heading": "Why You’ll Love It",
+            "subheading": "<ul><li>Enhances absorption of creams and moisturizers.<\/li><li>Reduces puffiness and under-eye circles.<\/li><li>Boosts circulation, brightens skin, and smooths fine lines.<\/li><li>Relaxes facial muscles for a calming effect.<\/li><\/ul>",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+            "button_style": "outline-primary",
+            "max_width": 1000,
+            "use_custom_colors_block": false,
+            "color_text_block": "#000000",
+            "color_background_block": "#ffffff",
+            "color_background_gradient_block": "",
+            "use_overlay": false,
+            "colors_overlay": "#ffffff",
+            "overlay_opacity": 0.3
+          }
+        },
+        "item_e9744Q": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_17_1.jpg",
+            "image_position": "object_position_middle_center",
+            "icon": "shopify:\/\/shop_images\/icon_2.png",
+            "preheading": "",
+            "heading": "How to Use",
+            "subheading": "<ul><li>Chill the roller in the refrigerator for 5-20 minutes for a refreshing, de-puffing effect.<\/li><li>Start from the center of your face and roll outward and upward.<\/li><li>Use the large end for cheeks, forehead, jawline, and neck.<\/li><li>Use the small end around the eyes and nose.<\/li><li>Roll gently, using slow, upward motions.<\/li><li>For best results, use daily with your favorite serum or moisturizer.<\/li><\/ul>",
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+            "button_style": "outline-primary",
+            "max_width": 1000,
+            "use_custom_colors_block": false,
+            "color_text_block": "#000000",
+            "color_background_block": "#ffffff",
+            "color_background_gradient_block": "",
+            "use_overlay": false,
+            "colors_overlay": "#ffffff",
+            "overlay_opacity": 0.3
+          }
+        }
+      },
+      "block_order": [
+        "item_6WAYHk",
+        "item_e9744Q"
+      ],
+      "settings": {
+        "layout": "full-width",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "item_margin": 0,
+        "image_width": "6",
+        "image_height": "adapt",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-start text-lg-start",
+        "image_layout": "alternate-right",
+        "enable_controls": false,
+        "enable_slider": false,
+        "style_slider": "slide-dark",
+        "enable_navigation": true,
+        "navigation_icon": "style-1",
+        "enable_pagination": true,
+        "slider_visual": "",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "loop": true,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "text_alignment_mobile": "text-start",
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "featured_product_F8qpWK": {
+      "type": "featured-product",
+      "blocks": {
+        "title_TRnjLK": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2",
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "judge_me_reviews_preview_badge_homepage_BKGJRg": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge_homepage\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "product": "luna-roller-quartz-facial-roller-for-radiant-relaxed-skin"
+          }
+        },
+        "price_nkzpzP": {
+          "type": "price",
+          "settings": {
+            "margin_top": 3,
+            "margin_bottom": 2
+          }
+        },
+        "text_dCjtz3": {
+          "type": "text",
+          "settings": {
+            "text": "Gently cools and soothes the skin for a radiant, refreshed look.",
+            "text_style": "body",
+            "margin_top": 0,
+            "margin_bottom": 4
+          }
+        },
+        "variant_picker_XRWQjt": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "quantity_selector_DLhgC6": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 2
+          }
+        },
+        "buy_buttons_HUytRq": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false,
+            "margin_top": 1,
+            "margin_bottom": 2
+          }
+        }
+      },
+      "block_order": [
+        "title_TRnjLK",
+        "judge_me_reviews_preview_badge_homepage_BKGJRg",
+        "price_nkzpzP",
+        "text_dCjtz3",
+        "variant_picker_XRWQjt",
+        "quantity_selector_DLhgC6",
+        "buy_buttons_HUytRq"
+      ],
+      "settings": {
+        "style_layout": "container page-width",
+        "product": "luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+        "secondary_background": false,
+        "media_size": "medium",
+        "media_right": true,
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "tiktok_bwJRrU": {
+      "type": "tiktok",
+      "blocks": {
+        "item_LtLAgf": {
+          "type": "item",
+          "settings": {
+            "tiktok_url": "https:\/\/www.tiktok.com\/@itsmarcosphilip\/video\/7489487809120652587"
+          }
+        },
+        "item_LTje4d": {
+          "type": "item",
+          "settings": {
+            "tiktok_url": "https:\/\/www.tiktok.com\/@beatricegherardini\/video\/7077978157923470598"
+          }
+        },
+        "item_eCKV86": {
+          "type": "item",
+          "settings": {
+            "tiktok_url": "https:\/\/www.tiktok.com\/@valeriiaveksler\/video\/7496216902633540870"
+          }
+        },
+        "item_fH6Gx8": {
+          "type": "item",
+          "settings": {
+            "tiktok_url": "https:\/\/www.tiktok.com\/@whiteoliven\/video\/7096840695612312833?"
+          }
+        }
+      },
+      "block_order": [
+        "item_LtLAgf",
+        "item_LTje4d",
+        "item_eCKV86",
+        "item_fH6Gx8"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "icon": "shopify:\/\/shop_images\/icon_2.png",
+        "preheading": "",
+        "heading": "Trend on Tiktok",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "heading_alignment": "text-center",
+        "button_label": "Follow us on Tiktok.",
+        "button_link": "https:\/\/www.tiktok.com\/",
+        "columns_desktop": 4,
+        "columns_tablet": 2,
+        "gutter": 4,
+        "use_custom_colors": true,
+        "color_text": "#f16424",
+        "color_background": "#ffffff",
+        "color_background_gradient": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    },
+    "banner_parallax_AFdPrM": {
+      "type": "banner-parallax",
+      "settings": {
+        "layout": "full-width",
+        "enable_custom_layout": false,
+        "image": "shopify:\/\/shop_images\/gift_1.jpg",
+        "type": "scroll",
+        "speed": 0.5,
+        "preheading": "Sale Off 60%",
+        "heading": "Great Gift Ideal",
+        "subheading": "<p>Looking for a thoughtful and elegant gift? The Luna Roller is the perfect gift for anyone who loves skincare, self-care, or holistic health. Whether it’s a birthday, holiday, anniversary, or just because, this beautifully packaged facial roller is a practical gift that your loved ones will truly appreciate.<\/p>",
+        "time": "",
+        "button_label": "Shop Now",
+        "button_link": "shopify:\/\/products\/luna-roller-quartz-facial-roller-for-radiant-relaxed-skin",
+        "button_style": "primary",
+        "enable_scroll": false,
+        "id_scroll": "",
+        "max_width": 700,
+        "image_height": "h-700",
+        "heading_tag": "h2",
+        "heading_size": "h0",
+        "text_box_position": "flex-middle-center",
+        "text_alignment": "text-md-center text-lg-center",
+        "use_custom_colors": true,
+        "color_text": "#ffffff",
+        "color_background": "rgba(0,0,0,0)",
+        "color_background_gradient": "",
+        "use_overlay": true,
+        "colors_overlay": "#333333",
+        "overlay_opacity": 0.5,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "image_height_mobile": "h-mb-650",
+        "text_alignment_mobile": "text-center",
+        "show_border": false,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "slideshow_v1_XaRh7z",
+    "marque_4V3fdj",
+    "compare_M8MeXM",
+    "counter_yq9MxP",
+    "multicolumn_9PcUUA",
+    "multirow_mymW4D",
+    "featured_product_F8qpWK",
+    "tiktok_bwJRrU",
+    "banner_parallax_AFdPrM"
+  ]
+}

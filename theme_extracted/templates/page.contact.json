@@ -1,0 +1,134 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "banner_image": "shopify:\/\/shop_images\/ds_1.jpg",
+        "color_text": "#ffffff",
+        "layout": "container page-width"
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "blocks": {
+        "info_LGwydX": {
+          "type": "info",
+          "settings": {
+            "heading": "Information",
+            "subheading": "<p>Below is for store Headquarters.<\/p>",
+            "content": "<h6><strong>PHONE<\/strong><\/h6><p>Call us on <a href=\"tel:001 (2) 3456 789\" title=\"001 (2) 3456 789\">001 (2) 3456 789<\/a><\/p><h6><strong>EMAIL<\/strong><\/h6><p>For general enquiries, email us at <\/p><p><a href=\"mailto:info@example.com\" title=\"info@example.com\">info@example.com<\/a><\/p><h6><strong>OPENING HOURS<\/strong><\/h6><p>Monday to Thursday: 8:45am to 5.30pm.<\/p><p>Friday: 8:45am to 5pm.<\/p><p>Saturday & Sunday: Closed.<\/p><h6><strong>ADDRESS<\/strong><\/h6><p>Premium Ltd.<\/p><p>123 Fake St. Toronto, Canada<\/p>"
+          }
+        },
+        "form_VBWafW": {
+          "type": "form",
+          "settings": {
+            "heading": "Send Us A Message",
+            "subheading": "",
+            "use_custom_colors": true,
+            "color_text": "#000000",
+            "color_background": "#f2f2f2",
+            "color_background_gradient": "",
+            "color_border": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "info_LGwydX",
+        "form_VBWafW"
+      ],
+      "settings": {
+        "button_style": "primary",
+        "heading_size": "h1",
+        "gutter": 4
+      }
+    },
+    "icon_with_text_XQTqJU": {
+      "type": "icon-with-text",
+      "blocks": {
+        "card_icon_KLKFhe": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi-credit-card",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "Secure Payment",
+            "subheading": "<p>Multiple payment methods with full encryption for your safety.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_hcmEqE": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi bi-truck",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "Fast Delivery",
+            "subheading": "<p>Nationwide delivery with trusted logistics partners.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_XBNFDL": {
+          "type": "card-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "bi bi-arrow-repeat",
+            "enable_svg": true,
+            "svg": "",
+            "heading": "Easy Return",
+            "subheading": "<p>Return or exchange within 7-14 days, no questions asked.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "card_icon_FTX86W": {
+          "type": "card-icon",
+          "settings": {
+            "icon": "bi-telephone-inbound",
+            "enable_svg": false,
+            "svg": "",
+            "heading": "24\/7 Support",
+            "subheading": "<p>We're always here to help via phone, email, or chat.<\/p>",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "card_icon_KLKFhe",
+        "card_icon_hcmEqE",
+        "card_icon_XBNFDL",
+        "card_icon_FTX86W"
+      ],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "",
+        "heading": "",
+        "subheading": "",
+        "heading_tag": "h2",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "show_read_more": false,
+        "button_label": "Buy it now",
+        "button_link": "shopify:\/\/collections\/all",
+        "button_style": "primary",
+        "columns_desktop": 3,
+        "columns_tablet": 2,
+        "columns_mobile": "1",
+        "gutter": 4,
+        "use_custom_colors": true,
+        "color_text": "#000000",
+        "color_background": "#f2f2f2",
+        "color_background_gradient": "",
+        "margin_top": 100,
+        "margin_bottom": 0,
+        "padding_top": 70,
+        "padding_bottom": 70,
+        "custom_id": "",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "form",
+    "icon_with_text_XQTqJU"
+  ]
+}
