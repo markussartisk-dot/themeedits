@@ -1,659 +1,641 @@
 {
   "sections": {
-    "slideshow_v3_UyQwrc": {
-      "type": "slideshow-v3",
+    "slideshow_hero": {
+      "type": "slideshow-v1",
       "blocks": {
-        "slide_hJJb9M": {
-          "type": "slide",
+        "slide_1": {
+          "type": "item",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Frame_1_1.png",
-            "preheading": "New In",
-            "heading": "Small Speaker Big Sound",
-            "heading_size": "h0",
-            "subheading": "<p>New colours. New styles. Same confidence.<\/p>",
-            "button_label": "Shop Now",
-            "button_link": "shopify:\/\/collections\/all",
+            "preheading": "TRUSTED BY 40,000+ CUSTOMERS",
+            "heading": "The At-Home Spa Treatment Your Body Has Been Begging For.",
+            "subheading": "<p>Professional vacuum therapy. Cordless. Rechargeable. $120 spa results — at home, on demand.</p>",
+            "button_label": "Shop MediCup — Free Shipping",
+            "button_link": "/products/medicup-massager",
             "button_style": "primary",
-            "product": "wireless-bluetooth-speaker-red",
-            "use_custom_colors": true,
-            "color_text": "#efefef",
-            "color_background": "#0e0e0e",
-            "color_background_gradient": "",
-            "color_background_shape": "#232222"
+            "use_custom_colors_block": true,
+            "color_text_block": "#FFFFFF",
+            "use_overlay": true,
+            "colors_overlay": "#000000",
+            "overlay_opacity": 40
           }
         },
-        "slide_FtDMzP": {
-          "type": "slide",
+        "slide_2": {
+          "type": "item",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Frame_2.png",
-            "preheading": "New in",
-            "heading": "Smart Speaker Smart Home",
-            "heading_size": "h0",
-            "subheading": "<p>New colours. New styles. Same confidence.<\/p>",
-            "button_label": "Shop Now",
-            "button_link": "shopify:\/\/collections\/all",
-            "button_style": "primary",
-            "product": "wireless-bluetooth-speaker-black",
-            "use_custom_colors": true,
-            "color_text": "#efefef",
-            "color_background": "#0e0e0e",
-            "color_background_gradient": "",
-            "color_background_shape": "#232222"
+            "preheading": "FOR ATHLETES & ACTIVE RECOVERY",
+            "heading": "Train Harder. Recover Faster. Wake Up Ready to Go Again.",
+            "subheading": "<p>The same vacuum therapy used in elite sports clinics — now in your hands, your schedule, your budget.</p>",
+            "button_label": "Discover MediCup",
+            "button_link": "/products/medicup-massager",
+            "button_style": "light",
+            "use_custom_colors_block": true,
+            "color_text_block": "#FFFFFF",
+            "use_overlay": true,
+            "colors_overlay": "#000000",
+            "overlay_opacity": 40
           }
         }
       },
-      "block_order": [
-        "slide_hJJb9M",
-        "slide_FtDMzP"
-      ],
+      "block_order": ["slide_1", "slide_2"],
       "settings": {
         "layout": "full-width",
-        "style_slider": "slide-light",
-        "enable_navigation": true,
-        "navigation_position": "center",
-        "navigation_icon": "style-1",
-        "enable_pagination": true,
-        "slider_visual": "bullets",
-        "auto_rotate": true,
-        "change_slides_speed": 5,
-        "loop": true,
-        "heading_tag": "h2",
-        "margin_top": 0,
-        "margin_bottom": 0,
-        "custom_id": "",
-        "custom_class": ""
+        "style": "animation-1",
+        "style_text": "none-style-text",
+        "heading_tag": "h1",
+        "heading_size": "h0",
+        "image_height": "h-700",
+        "image_height_mobile": "h-500",
+        "text_box_position": "center-left",
+        "text_alignment": "text-start",
+        "show_nav": true,
+        "show_dots": true,
+        "auto_play": true,
+        "speed": 6,
+        "loop": true
       }
     },
-    "marque_84CHyn": {
+    "marque_trust": {
       "type": "marque",
       "blocks": {
-        "marque_JJ6ARa": {
+        "m1": {
           "type": "marque",
           "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
+            "content": "<p>★★★★★  Over 40,000 Happy Customers</p>"
           }
         },
-        "marque_weMBYL": {
+        "m2": {
           "type": "marque",
           "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
+            "content": "<p>⚡  5 Adjustable Suction Levels</p>"
           }
         },
-        "marque_txa4xW": {
+        "m3": {
           "type": "marque",
           "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
+            "content": "<p>🔒  30-Day Money-Back Guarantee</p>"
           }
         },
-        "marque_nF4rCN": {
+        "m4": {
           "type": "marque",
           "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
+            "content": "<p>🚚  Free Shipping on All Orders</p>"
           }
         },
-        "marque_eA8m3D": {
+        "m5": {
           "type": "marque",
           "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
+            "content": "<p>🏆  As Seen on TikTok · Loved by Physios</p>"
           }
         },
-        "marque_yUVgXV": {
+        "m6": {
           "type": "marque",
           "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
+            "content": "<p>💆  Works on Back · Neck · Thighs · Glutes · Arms</p>"
+          }
+        },
+        "m7": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>★★★★★  Over 40,000 Happy Customers</p>"
+          }
+        },
+        "m8": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>⚡  5 Adjustable Suction Levels</p>"
+          }
+        },
+        "m9": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>🔒  30-Day Money-Back Guarantee</p>"
+          }
+        },
+        "m10": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>🚚  Free Shipping on All Orders</p>"
+          }
+        },
+        "m11": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>🏆  As Seen on TikTok · Loved by Physios</p>"
+          }
+        },
+        "m12": {
+          "type": "marque",
+          "settings": {
+            "content": "<p>💆  Works on Back · Neck · Thighs · Glutes · Arms</p>"
           }
         }
       },
-      "block_order": [
-        "marque_JJ6ARa",
-        "marque_weMBYL",
-        "marque_txa4xW",
-        "marque_nF4rCN",
-        "marque_eA8m3D",
-        "marque_yUVgXV"
-      ],
+      "block_order": ["m1","m2","m3","m4","m5","m6","m7","m8","m9","m10","m11","m12"],
       "settings": {
-        "layout": "container page-width",
-        "time": 30,
-        "reverse": false,
-        "label_font_size": "h6",
-        "height_image": "icon-h-medium",
+        "layout": "full-width",
+        "time": 20,
         "use_custom_colors": true,
-        "color_text": "#ffffff",
-        "color_background": "#0e0e0e",
-        "color_background_gradient": "",
+        "color_background": "#1A1A2E",
+        "color_text": "#FFFFFF",
+        "padding_top": 14,
+        "padding_bottom": 14,
         "margin_top": 0,
-        "margin_bottom": 0,
-        "padding_top": 20,
-        "padding_bottom": 20,
-        "custom_id": "",
-        "custom_class": ""
+        "margin_bottom": 0
       }
     },
-    "image_with_text_9Aeiny": {
-      "type": "image-with-text",
+    "logo_bar": {
+      "type": "logo-bar",
       "blocks": {
-        "heading_eEg3Jx": {
-          "type": "heading",
-          "settings": {
-            "heading": "Bluetooth Speaker",
-            "heading_tag": "h2",
-            "heading_size": "h1",
-            "margin_top": 0
-          }
+        "logo1": {
+          "type": "logo",
+          "settings": {}
         },
-        "text_N4yDRn": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Big Sound, Rugged Design<\/p>",
-            "margin_top": 3
-          }
+        "logo2": {
+          "type": "logo",
+          "settings": {}
         },
-        "iconwithtext_qRqYLd": {
-          "type": "iconwithtext",
-          "settings": {
-            "margin_top": 3,
-            "image1": "shopify:\/\/shop_images\/battery_charging_full_24dp_1F1F1F_FILL0_wght200_GRAD0_opsz24_ed226bde-1755-4a74-bfa3-763930d935bb.svg",
-            "heading1": "30-Hour Playing Time",
-            "subheading1": "<p>Enjoy up to 30 hours of playtime on a single charge. Recharge quickly in just 2 hours via USB.<\/p>",
-            "image2": "shopify:\/\/shop_images\/bluetooth_searching_24dp_1F1F1F_FILL0_wght200_GRAD0_opsz24_abbd1116-f535-4610-8dfd-b00db7a5d11b.svg",
-            "heading2": "Bluetooth 5.0 Connectivity",
-            "subheading2": "<p>Stable and fast wireless connection up to 33 ft (10 m). Seamlessly pairs with smartphones, tablets, laptops, and more.<\/p>",
-            "image3": "shopify:\/\/shop_images\/water_24dp_1F1F1F_FILL0_wght200_GRAD0_opsz24_79f96a36-d9e0-4059-af6d-f3a5a4df838c.svg",
-            "heading3": "IPX7 waterpoor",
-            "subheading3": "<p>Designed to withstand water immersion up to 1 meter for 30 minutes perfect for poolside, showers, or rainy days. Splash it, dunk it, no worries!<\/p>"
-          }
+        "logo3": {
+          "type": "logo",
+          "settings": {}
+        },
+        "logo4": {
+          "type": "logo",
+          "settings": {}
+        },
+        "logo5": {
+          "type": "logo",
+          "settings": {}
         }
       },
-      "block_order": [
-        "heading_eEg3Jx",
-        "text_N4yDRn",
-        "iconwithtext_qRqYLd"
-      ],
+      "block_order": ["logo1","logo2","logo3","logo4","logo5"],
       "settings": {
-        "style_layout": "none",
-        "image": "shopify:\/\/shop_images\/Frame_3_2.png",
-        "label_link": "shopify:\/\/collections\/all",
-        "layout": "container page-width",
-        "image_second": false,
-        "image_width": "50",
-        "image_height": "adapt",
-        "max_width": 600,
-        "image_position": "object_position_middle_center",
-        "text_box_position": "flex-middle-center",
-        "text_alignment": "text-md-start text-lg-start",
-        "enable_controls": false,
-        "use_custom_colors": false,
-        "color_text": "#000000",
-        "color_background": "#ffffff",
-        "color_background_gradient": "",
-        "color_background_block": "#ffffff",
-        "color_background_gradient_block": "",
-        "margin_top": 0,
-        "margin_bottom": 0,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "text_alignment_mobile": "text-start",
-        "custom_id": "",
-        "custom_class": ""
-      }
-    },
-    "marque_KX8RXJ": {
-      "type": "marque",
-      "blocks": {
-        "marque_JtBqMf": {
-          "type": "marque",
-          "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
-          }
-        },
-        "marque_JCrQEi": {
-          "type": "marque",
-          "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
-          }
-        },
-        "marque_KrMQbt": {
-          "type": "marque",
-          "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
-          }
-        },
-        "marque_aLnAdC": {
-          "type": "marque",
-          "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
-          }
-        },
-        "marque_EQzYcU": {
-          "type": "marque",
-          "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
-          }
-        },
-        "marque_kUeXbh": {
-          "type": "marque",
-          "settings": {
-            "content": "<p>20% OFF FOR NEXT PRODUCT<\/p>",
-            "link": "shopify:\/\/collections"
-          }
-        }
-      },
-      "block_order": [
-        "marque_JtBqMf",
-        "marque_JCrQEi",
-        "marque_KrMQbt",
-        "marque_aLnAdC",
-        "marque_EQzYcU",
-        "marque_kUeXbh"
-      ],
-      "settings": {
-        "layout": "container page-width",
-        "time": 30,
-        "reverse": true,
-        "label_font_size": "h6",
-        "height_image": "icon-h-medium",
-        "use_custom_colors": true,
-        "color_text": "#ffffff",
-        "color_background": "#0e0e0e",
-        "color_background_gradient": "",
-        "margin_top": 0,
-        "margin_bottom": 90,
-        "padding_top": 20,
-        "padding_bottom": 20,
-        "custom_id": "",
-        "custom_class": ""
-      }
-    },
-    "image_with_text_pQcF7T": {
-      "type": "image-with-text",
-      "blocks": {
-        "heading_7bcA7a": {
-          "type": "heading",
-          "settings": {
-            "heading": "Technical Specifications",
-            "heading_tag": "h2",
-            "heading_size": "h1",
-            "margin_top": 0
-          }
-        },
-        "text_UyaE8b": {
-          "type": "text",
-          "settings": {
-            "text": "<ul><li><strong>Material:<\/strong> Macromolecular Compound<\/li><li><strong>Compatible Devices:<\/strong> Phones<\/li><li><strong>Dimensions:<\/strong> 3.03\" (D) x 9.07\" (W) x 2.99\" (H)<\/li><li><strong>Item Weight:<\/strong> 1.34 pounds<\/li><li><strong>Waterproof:<\/strong> Yes (IPX7 certified)<\/li><li><strong>Warranty Type:<\/strong> Limited Warranty<\/li><li><strong>Control Method: <\/strong>Voice Control<\/li><\/ul>",
-            "margin_top": 3
-          }
-        }
-      },
-      "block_order": [
-        "heading_7bcA7a",
-        "text_UyaE8b"
-      ],
-      "settings": {
-        "style_layout": "none",
-        "image": "shopify:\/\/shop_images\/banner_2.jpg",
-        "label_link": "shopify:\/\/collections\/all",
-        "layout": "container page-width",
-        "image_second": true,
-        "image_width": "50",
-        "image_height": "adapt",
-        "max_width": 600,
-        "image_position": "object_position_middle_center",
-        "text_box_position": "flex-middle-center",
-        "text_alignment": "text-md-start text-lg-start",
-        "enable_controls": false,
-        "use_custom_colors": false,
-        "color_text": "#000000",
-        "color_background": "#ffffff",
-        "color_background_gradient": "",
-        "color_background_block": "#ffffff",
-        "color_background_gradient_block": "",
-        "margin_top": 0,
-        "margin_bottom": 90,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "text_alignment_mobile": "text-start",
-        "custom_id": "",
-        "custom_class": ""
-      }
-    },
-    "featured_collection_v3_rLqCzh": {
-      "type": "featured-collection-v3",
-      "settings": {
-        "layout": "container page-width",
-        "preheading": "Sale Off 30%",
-        "heading": "Featured Products",
-        "heading_tag": "h2",
-        "heading_size": "h1",
-        "subheading": "",
-        "collection": "wireless-bluetooth-speaker",
-        "products_to_show": 8,
-        "show_view_all": true,
-        "button_label": "Shop All",
-        "button_link": "shopify:\/\/collections\/wireless-bluetooth-speaker",
-        "image_height": "adapt",
-        "image_position": "object_position_middle_center",
-        "enable_quick_add": true,
-        "enable_overlay_image": false,
-        "use_custom_colors": false,
-        "color_text": "#000000",
-        "color_background": "#ffffff",
-        "color_background_gradient": "",
-        "enable_parallax": false,
-        "type": "scroll",
-        "speed": 0.5,
-        "margin_top": 0,
-        "margin_bottom": 0,
-        "padding_top": 0,
-        "padding_bottom": 100,
-        "custom_id": "",
-        "custom_class": ""
-      }
-    },
-    "quotes_v1_DmmXhz": {
-      "type": "quotes-v1",
-      "blocks": {
-        "quote_dEAYT7": {
-          "type": "quote",
-          "settings": {
-            "avatar": "shopify:\/\/shop_images\/avatar_1.jpg",
-            "quote": "<h5>Absolutely love the decor pieces I bought! They added such a warm and elegant touch to my living room. Great quality!<\/h5>",
-            "author": "Emily Carter,",
-            "info": "Graphic Designer",
-            "use_custom_colors": false,
-            "color_text": "#000000",
-            "color_background": "#ffffff",
-            "color_background_gradient": ""
-          }
-        },
-        "quote_maQF34": {
-          "type": "quote",
-          "settings": {
-            "avatar": "shopify:\/\/shop_images\/avatar-2_1.jpg",
-            "quote": "<h5>Beautiful, unique items that you won't find anywhere else. The craftsmanship is top-notch, and everything arrived exactly as pictured.<\/h5>",
-            "author": "Daniel Brooks",
-            "info": "Software Engineer",
-            "use_custom_colors": false,
-            "color_text": "#000000",
-            "color_background": "#ffffff",
-            "color_background_gradient": ""
-          }
-        },
-        "quote_yUyjAR": {
-          "type": "quote",
-          "settings": {
-            "avatar": "shopify:\/\/shop_images\/avatar-3_1.jpg",
-            "quote": "<h5>I'm obsessed with the style! Every piece fits perfectly with my aesthetic. Highly recommend for anyone who loves home styling.<\/h5>",
-            "author": "Chloe Anderson",
-            "info": "Architect",
-            "use_custom_colors": false,
-            "color_text": "#000000",
-            "color_background": "#ffffff",
-            "color_background_gradient": ""
-          }
-        },
-        "quote_gzgzj7": {
-          "type": "quote",
-          "settings": {
-            "avatar": "shopify:\/\/shop_images\/avatar-1_1.jpg",
-            "quote": "<h5>Stylish and high-quality decor that makes any room feel more inviting. I'm impressed with the design and fast shipping!<\/h5>",
-            "author": "Thomas Bennett",
-            "info": "Business Analyst",
-            "use_custom_colors": false,
-            "color_text": "#000000",
-            "color_background": "#ffffff",
-            "color_background_gradient": ""
-          }
-        }
-      },
-      "block_order": [
-        "quote_dEAYT7",
-        "quote_maQF34",
-        "quote_yUyjAR",
-        "quote_gzgzj7"
-      ],
-      "settings": {
-        "layout": "container page-width",
-        "preheading": "",
-        "heading": "Customer Say",
-        "subheading": "",
-        "heading_tag": "h2",
-        "heading_size": "h1",
-        "heading_alignment": "text-center",
-        "enable_slider": true,
-        "style_slider": "slide-light",
-        "enable_navigation": true,
-        "navigation_icon": "style-1",
-        "enable_pagination": true,
-        "slider_visual": "",
-        "auto_rotate": true,
-        "change_slides_speed": 5,
-        "loop": true,
-        "columns_desktop": 3,
-        "columns_tablet": 2,
-        "columns_mobile": 1,
-        "gutter": 4,
-        "text_alignment": "text-center",
-        "use_custom_colors": true,
-        "color_text": "#ffffff",
-        "color_background": "#e1ebf7",
-        "color_background_gradient": "",
-        "enable_parallax": true,
-        "background_image": "shopify:\/\/shop_images\/a_1.jpg",
-        "type": "scroll",
-        "speed": 0.5,
-        "margin_top": 0,
-        "margin_bottom": 90,
-        "padding_top": 150,
-        "padding_bottom": 150,
-        "custom_id": "",
-        "custom_class": ""
-      }
-    },
-    "collapsible_content_8M7He4": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_row_tKW8xK": {
-          "type": "collapsible-row",
-          "settings": {
-            "heading": "What is your return and refund policy?",
-            "row_content": "<p>We accept returns within 14 days of purchase. Items must be unused and in their original packaging. Once we receive and inspect the returned item, we will process your refund within 5-7 business days. Shipping fees are non-refundable.<\/p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_AmW7L3": {
-          "type": "collapsible-row",
-          "settings": {
-            "heading": "Do you offer free shipping or have any shipping fees?",
-            "row_content": "<p>We offer free shipping on all orders over $50. For orders under $50, a flat shipping fee of $5 applies. Shipping costs will be calculated at checkout based on your location and the items in your cart.<\/p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_xE7dCw": {
-          "type": "collapsible-row",
-          "settings": {
-            "heading": "How long does it take to process and ship my order?",
-            "row_content": "<p>Orders are processed within 1-2 business days. Standard shipping usually takes 3-7 business days depending on your location. You will receive a confirmation email with tracking information once your order has been shipped.<\/p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_4fUgTA": {
-          "type": "collapsible-row",
-          "settings": {
-            "heading": "Do you offer any warranties or guarantees on your products?",
-            "row_content": "<p>Yes, we offer a 30-day satisfaction guarantee. If you're not happy with your purchase, you can return it for a refund or exchange. Some products may also come with a manufacturer warranty-please check the product page for specific details.<\/p>",
-            "page": ""
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_row_tKW8xK",
-        "collapsible_row_AmW7L3",
-        "collapsible_row_xE7dCw",
-        "collapsible_row_4fUgTA"
-      ],
-      "settings": {
-        "layout": "container page-width",
-        "style": "style-2",
-        "image": "shopify:\/\/shop_images\/banner_1_4893b5bf-3c4c-4231-8e9c-313decc314c0.jpg",
-        "preheading": "FAQs",
-        "heading": "You Asked, We Answered",
-        "subheading": "",
-        "heading_size": "h1",
-        "heading_tag": "h2",
-        "heading_alignment": "text-center",
-        "image_second": true,
-        "image_height": "h-450",
-        "use_custom_colors": false,
-        "color_text": "#000000",
-        "color_background": "#f2f2f2",
-        "color_background_gradient": "",
-        "margin_top": 0,
-        "margin_bottom": 100,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "custom_id": "",
-        "custom_class": ""
-      }
-    },
-    "icon_with_text_6DyYfG": {
-      "type": "icon-with-text",
-      "blocks": {
-        "card_icon_NAVCzg": {
-          "type": "card-icon",
-          "settings": {
-            "icon": "bi-credit-card",
-            "enable_svg": false,
-            "svg": "",
-            "heading": "Secure Payment",
-            "subheading": "<p>Multiple payment methods with full encryption for your safety.<\/p>",
-            "button_link": "shopify:\/\/collections\/all"
-          }
-        },
-        "card_icon_MifaYK": {
-          "type": "card-icon",
-          "settings": {
-            "icon": "bi bi-truck",
-            "enable_svg": false,
-            "svg": "",
-            "heading": "Fast Delivery",
-            "subheading": "<p>Nationwide delivery with trusted logistics partners.<\/p>",
-            "button_link": "shopify:\/\/collections\/all"
-          }
-        },
-        "card_icon_hUTWxL": {
-          "type": "card-icon",
-          "disabled": true,
-          "settings": {
-            "icon": "bi bi-arrow-repeat",
-            "enable_svg": true,
-            "svg": "",
-            "heading": "Easy Return",
-            "subheading": "<p>Return or exchange within 7-14 days, no questions asked.<\/p>",
-            "button_link": "shopify:\/\/collections\/all"
-          }
-        },
-        "card_icon_JFmdhN": {
-          "type": "card-icon",
-          "settings": {
-            "icon": "bi-telephone-inbound",
-            "enable_svg": false,
-            "svg": "",
-            "heading": "24\/7 Support",
-            "subheading": "<p>We're always here to help via phone, email, or chat.<\/p>",
-            "button_link": "shopify:\/\/collections\/all"
-          }
-        }
-      },
-      "block_order": [
-        "card_icon_NAVCzg",
-        "card_icon_MifaYK",
-        "card_icon_hUTWxL",
-        "card_icon_JFmdhN"
-      ],
-      "disabled": true,
-      "settings": {
-        "layout": "container page-width",
-        "preheading": "",
+        "preheading": "AS SEEN IN",
         "heading": "",
         "subheading": "",
-        "heading_tag": "h2",
-        "heading_size": "h2",
+        "columns_desktop": 5,
+        "columns_tablet": 3,
+        "columns_mobile": 3,
         "heading_alignment": "text-center",
-        "show_read_more": false,
-        "button_label": "Buy it now",
-        "button_link": "shopify:\/\/collections\/all",
-        "button_style": "primary",
-        "columns_desktop": 3,
-        "columns_tablet": 2,
-        "columns_mobile": "1",
-        "gutter": 4,
-        "use_custom_colors": false,
-        "color_text": "#000000",
-        "color_background": "#ffffff",
-        "color_background_gradient": "",
-        "margin_top": 0,
-        "margin_bottom": 0,
-        "padding_top": 0,
-        "padding_bottom": 70,
-        "custom_id": "",
-        "custom_class": ""
+        "padding_top": 40,
+        "padding_bottom": 40
       }
     },
-    "newsletter_MK6Caf": {
-      "type": "newsletter",
+    "counter_stats": {
+      "type": "counter",
       "blocks": {
-        "heading_NQxQra": {
+        "stat1": {
+          "type": "item",
+          "settings": {
+            "number": "40000",
+            "info_number": "+",
+            "enable_star": false,
+            "heading": "Customers Relieved"
+          }
+        },
+        "stat2": {
+          "type": "item",
+          "settings": {
+            "number": "4.9",
+            "info_number": "★",
+            "enable_star": true,
+            "heading": "Average Rating"
+          }
+        },
+        "stat3": {
+          "type": "item",
+          "settings": {
+            "number": "90",
+            "info_number": "%",
+            "enable_star": false,
+            "heading": "Report Results in Week 1"
+          }
+        },
+        "stat4": {
+          "type": "item",
+          "settings": {
+            "number": "30",
+            "info_number": "-Day",
+            "enable_star": false,
+            "heading": "Returns Guarantee"
+          }
+        }
+      },
+      "block_order": ["stat1","stat2","stat3","stat4"],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-v1",
+        "preheading": "THE NUMBERS",
+        "heading": "",
+        "heading_alignment": "text-center",
+        "use_custom_colors": true,
+        "color_background": "#F8F7F4",
+        "color_text": "#1A1A2E",
+        "enable_parallax": true,
+        "parallax_type": "scale-opacity",
+        "speed": 3,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_product": {
+      "type": "featured-product",
+      "settings": {
+        "preheading": "OUR BESTSELLER",
+        "heading": "",
+        "media_size": "large",
+        "use_custom_colors": true,
+        "color_background": "#FFFFFF",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "benefits_pillars": {
+      "type": "icon-with-text-v1",
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "WHY MEDICUP WORKS",
+        "heading": "Three Things No Foam Roller Can Do.",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "columns_desktop": 3,
+        "columns_tablet": 3,
+        "columns_mobile": 1,
+        "gutter": 4,
+        "icon_1": "bi bi-arrow-up-circle",
+        "heading_1": "Instant Tension Release",
+        "subheading_1": "<p>MediCup lifts the tissue — not compresses it. Vacuum therapy reaches into the fascia that foam rollers and massage guns physically cannot. Knots that have lived in your body for months dissolve in minutes.</p>",
+        "icon_2": "bi bi-heart-pulse",
+        "heading_2": "Accelerated Recovery",
+        "subheading_2": "<p>The suction floods oxygen-starved muscles with fresh blood. DOMS is reduced. Inflammation is flushed. Athletes use this exact technology to cut their recovery time by days — not hours.</p>",
+        "icon_3": "bi bi-stars",
+        "heading_3": "Visible Results Fast",
+        "subheading_3": "<p>90% of MediCup customers report feeling a difference within the first session. Consistent use over 7 days produces lasting changes in muscle flexibility, circulation, and daily comfort.</p>",
+        "use_custom_colors": true,
+        "color_background": "#1A1A2E",
+        "color_text": "#FFFFFF",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "iwt_audience": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "IS THIS FOR YOU?"
+          }
+        },
+        "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Subscribe to our emails",
-            "heading_size": "h1"
+            "heading": "You Don't Have to Keep Living With It.",
+            "heading_tag": "h2",
+            "heading_size": "h2"
           }
         },
-        "paragraph_cDypaY": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>MediCup is for you if:</strong></p><p>✓ You sit at a desk and carry your tension in your neck, shoulders, or lower back</p><p>✓ You work out and want to recover faster with less soreness</p><p>✓ You've tried massage, heat pads, and foam rollers — and still feel the same</p><p>✓ You want spa-quality treatment without $80–$120 appointment fees</p><p>✓ You just want to feel good in your body again</p><p>If any of those sound like you — this was made for you.</p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Get My MediCup — Free Shipping",
+            "button_link": "/products/medicup-massager",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": ["caption","heading","text","button"],
+      "settings": {
+        "layout": "container page-width",
+        "image_second": true,
+        "image_height": "h-600",
+        "style_layout": "style-1",
+        "text_alignment": "text-start",
+        "text_alignment_mobile": "text-start",
+        "use_custom_colors": true,
+        "color_background": "#F8F7F4",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "video_demo": {
+      "type": "video-with-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "WATCH IT WORK"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "See What Happens to Your Muscles in the First 90 Seconds.",
+            "heading_tag": "h2",
+            "heading_size": "h3"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>This is the part no other self-care tool can show you — the moment the fascia releases, blood rushes in, and everything unclenches.</p><p>Watch 40,000 customers' favourite 90 seconds.</p>"
+          }
+        },
+        "iconwithtext": {
+          "type": "iconwithtext",
+          "settings": {
+            "heading1": "Level 1–5 suction — you control the depth",
+            "heading2": "Lymphatic drainage reduces puffiness & swelling",
+            "heading3": "90-minute cordless battery — no interruptions"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now — Free Shipping",
+            "button_link": "/products/medicup-massager",
+            "button_style": "light"
+          }
+        }
+      },
+      "block_order": ["caption","heading","text","iconwithtext","button"],
+      "settings": {
+        "layout": "container page-width",
+        "image_width": "60",
+        "image_second": false,
+        "text_alignment": "text-start",
+        "use_custom_colors": true,
+        "color_background": "#1A1A2E",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "audience_cards": {
+      "type": "multicolumn",
+      "blocks": {
+        "card1": {
+          "type": "column",
+          "settings": {
+            "preheading": "FOR DESK WORKERS",
+            "heading": "\"My neck finally stops hurting by 3pm.\"",
+            "subheading": "<p>If you spend hours hunched over a screen, MediCup targets the upper trap, neck, and shoulder tension that builds up every single day.</p>",
+            "button_label": "Shop Now",
+            "button_link": "/products/medicup-massager",
+            "button_style": "primary"
+          }
+        },
+        "card2": {
+          "type": "column",
+          "settings": {
+            "preheading": "FOR ATHLETES",
+            "heading": "\"I recover in half the time now.\"",
+            "subheading": "<p>Use MediCup post-session on legs, glutes, calves, and shoulders. Flush lactic acid, reduce DOMS, and wake up ready to go again.</p>",
+            "button_label": "Shop Now",
+            "button_link": "/products/medicup-massager",
+            "button_style": "primary"
+          }
+        },
+        "card3": {
+          "type": "column",
+          "settings": {
+            "preheading": "FOR EVERYDAY RELIEF",
+            "heading": "\"Finally something that actually works.\"",
+            "subheading": "<p>For chronic tightness, joint stiffness, and the aches that come with everyday life — MediCup gives you professional-grade relief without the appointment.</p>",
+            "button_label": "Shop Now",
+            "button_link": "/products/medicup-massager",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": ["card1","card2","card3"],
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-1",
+        "preheading": "BUILT FOR YOUR LIFE",
+        "heading": "One Device. Every Body. Every Day.",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "columns_desktop": 3,
+        "columns_tablet": 3,
+        "image_height": "h-400",
+        "text_alignment": "text-center",
+        "gutter": 4,
+        "use_custom_colors": true,
+        "color_background": "#FFFFFF",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "testimonials": {
+      "type": "quotes-v1",
+      "blocks": {
+        "q1": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"I had a knot in my shoulder for THREE years. MediCup dissolved it in one session. I actually cried. I forgot what it felt like not to be in pain.\"</p>",
+            "author": "Sarah M.",
+            "info": "Verified Customer · London, UK"
+          }
+        },
+        "q2": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"As a PT I'm skeptical of everything. But my DOMS after heavy leg sessions is practically zero now. The whole team has one. It's not a gimmick — the science is real.\"</p>",
+            "author": "Jake R.",
+            "info": "Personal Trainer · Sydney, AU"
+          }
+        },
+        "q3": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"My physio charges $120 a session. MediCup gives me the same result at home in 5 minutes. I've saved over $800 this year alone. Wish I'd found this sooner.\"</p>",
+            "author": "Priya T.",
+            "info": "Verified Customer · Toronto, CA"
+          }
+        },
+        "q4": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"Nine hours at a desk was destroying my neck. I'd tried everything. Two weeks with MediCup and I'm sleeping through the night for the first time in months.\"</p>",
+            "author": "David L.",
+            "info": "Software Engineer · New York, US"
+          }
+        },
+        "q5": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"My daughter bought me this and I thought it was silly. I used it once and messaged her immediately. I use it every single evening now. Absolute game changer.\"</p>",
+            "author": "Margaret W.",
+            "info": "Verified Customer · Dublin, IE"
+          }
+        },
+        "q6": {
+          "type": "quote",
+          "settings": {
+            "quote": "<p>\"I've tried every foam roller, gun, and heat pad. Nothing compares to suction therapy. It's the only thing that actually gets INTO the muscle. Worth ten times the price.\"</p>",
+            "author": "Marcus S.",
+            "info": "Marathon Runner · Berlin, DE"
+          }
+        }
+      },
+      "block_order": ["q1","q2","q3","q4","q5","q6"],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "REAL PEOPLE. REAL RESULTS.",
+        "heading": "What Our Customers Say.",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "enable_slider": true,
+        "text_alignment": "text-center",
+        "use_custom_colors": true,
+        "color_background": "#F8F7F4",
+        "color_text": "#1A1A2E",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "urgency_banner": {
+      "type": "banner-parallax",
+      "settings": {
+        "layout": "full-width",
+        "image_height": "h-450",
+        "image_height_mobile": "h-350",
+        "text_box_position": "center",
+        "text_alignment": "text-center",
+        "use_overlay": true,
+        "colors_overlay": "#000000",
+        "overlay_opacity": 45,
+        "enable_scroll": true,
+        "type": "scroll",
+        "speed": 4,
+        "preheading": "LIMITED TIME OFFER",
+        "heading": "Free Shipping on All Orders — Today Only.",
+        "subheading": "<p>Join 40,000+ customers who chose to stop living with pain. Order today and get free tracked shipping on us.</p>",
+        "button_label": "Claim Free Shipping →",
+        "button_link": "/products/medicup-massager",
+        "button_style": "light",
+        "use_custom_colors": true,
+        "color_text": "#FFFFFF",
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "tiktok_wall": {
+      "type": "tiktok",
+      "blocks": {
+        "tt1": {
+          "type": "item",
+          "settings": {
+            "url": "https://www.tiktok.com/@medicup/video/1"
+          }
+        },
+        "tt2": {
+          "type": "item",
+          "settings": {
+            "url": "https://www.tiktok.com/@medicup/video/2"
+          }
+        },
+        "tt3": {
+          "type": "item",
+          "settings": {
+            "url": "https://www.tiktok.com/@medicup/video/3"
+          }
+        },
+        "tt4": {
+          "type": "item",
+          "settings": {
+            "url": "https://www.tiktok.com/@medicup/video/4"
+          }
+        }
+      },
+      "block_order": ["tt1","tt2","tt3","tt4"],
+      "settings": {
+        "layout": "container page-width",
+        "preheading": "AS SEEN ON TIKTOK",
+        "heading": "The Internet Can't Stop Talking About Us.",
+        "subheading": "<p>Real customers. Real reactions. Zero scripts.</p>",
+        "heading_size": "h2",
+        "heading_alignment": "text-center",
+        "columns_desktop": 4,
+        "columns_tablet": 2,
+        "gutter": 3,
+        "button_label": "Follow Us @MediCup",
+        "button_link": "https://www.tiktok.com/@medicup",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "final_cta": {
+      "type": "rich-text",
+      "settings": {
+        "layout": "container page-width",
+        "style": "style-1",
+        "full_width": false,
+        "preheading": "YOUR BODY DESERVES BETTER",
+        "heading": "<p>Stop Managing the Pain.<br/>Start Ending It.</p>",
+        "heading_tag": "h2",
+        "heading_size": "h1",
+        "subheading": "<p>MediCup ships free. Arrives in 3–7 days. Backed by a 30-day money-back guarantee. There is no risk. There is only the version of you that stopped living with that ache.</p>",
+        "button_label": "Order My MediCup Now →",
+        "button_link": "/products/medicup-massager",
+        "button_style": "light",
+        "text_alignment_desktop": "text-center",
+        "text_alignment_mobile": "text-center",
+        "use_custom_colors": true,
+        "color_background": "#1A1A2E",
+        "color_text": "#FFFFFF",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 10% Off Your First Order.",
+            "heading_size": "h2"
+          }
+        },
+        "paragraph": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>Be the first to know about new collections and exclusive offers.<\/p>"
+            "text": "Join 40,000+ customers already living pain-free. Subscribe for your welcome discount, plus exclusive wellness tips, new drops, and members-only offers."
           }
         },
-        "email_form_qfrd9c": {
+        "email_form": {
           "type": "email_form",
           "settings": {}
         }
       },
-      "block_order": [
-        "heading_NQxQra",
-        "paragraph_cDypaY",
-        "email_form_qfrd9c"
-      ],
+      "block_order": ["heading","paragraph","email_form"],
       "settings": {
         "full_width": true,
-        "padding_top": 0,
-        "padding_bottom": 100
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     }
   },
   "order": [
-    "slideshow_v3_UyQwrc",
-    "marque_84CHyn",
-    "image_with_text_9Aeiny",
-    "marque_KX8RXJ",
-    "image_with_text_pQcF7T",
-    "featured_collection_v3_rLqCzh",
-    "quotes_v1_DmmXhz",
-    "collapsible_content_8M7He4",
-    "icon_with_text_6DyYfG",
-    "newsletter_MK6Caf"
+    "slideshow_hero",
+    "marque_trust",
+    "logo_bar",
+    "counter_stats",
+    "featured_product",
+    "benefits_pillars",
+    "iwt_audience",
+    "video_demo",
+    "audience_cards",
+    "testimonials",
+    "urgency_banner",
+    "tiktok_wall",
+    "final_cta",
+    "newsletter"
   ]
 }
